@@ -1,0 +1,6 @@
+{
+  "name": "KURYER PROBLEMİ — FLASHLY FLEET",
+  "description": "Aktiv kuryerlər üçün rəsmi dəstək xidməti. Müraciətiniz birbaşa flit rəhbərliyinə çatır.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,3463 @@
+<!doctype html>
+<html lang="az" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KURYER PROBLEMİ | FLASHLY FLEET — Rəsmi Dəstək Xidməti</title>
+    <meta
+      name="description"
+      content="Aktiv kuryerlər üçün rəsmi dəstək xidməti. Müraciətiniz birbaşa flit rəhbərliyinə çatır."
+    />
+    <meta property="og:title" content="KURYER PROBLEMİ | FLASHLY FLEET" />
+    <meta
+      property="og:description"
+      content="Aktiv kuryerlər üçün rəsmi dəstək xidməti. Müraciətiniz birbaşa flit rəhbərliyinə çatır."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --font-display: "Source Serif 4", Georgia, serif;
+        --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+        --font-mono: "JetBrains Mono", monospace;
+
+        --navy-deep: #061124;
+        --navy-core: #0a1931;
+        --navy-card: #071428;
+        --navy-elevated: #0f2447;
+        --navy-hover: #132b54;
+        --navy-toggle-hover: #16305e;
+
+        --gold-primary: #c9a227;
+        --gold-bright: #d4af37;
+        --gold-champagne: #e5c258;
+
+        --cream-card: #fdfbf6;
+        --light-canvas: #f7f4eb;
+        --privacy-bg-light: #efece3;
+        --slate-200: #e2e8f0;
+        --slate-300: #cbd5e1;
+        --slate-400: #94a3b8;
+        --slate-600: #475569;
+        --slate-700: #334155;
+
+        --emerald: #25d366;
+        --emerald-hover: #20bd5a;
+        --emerald-text: #047857;
+        --emerald-bar: #059669;
+        --telegram-blue: #0088cc;
+        --telegram-blue-hover: #0077b5;
+        --facebook-blue: #1877f2;
+        --facebook-blue-hover: #1565d8;
+        --red-text: #b91c1c;
+        --red-light: #f87171;
+        --red-border: #dc2626;
+        --red-bg: #fef2f2;
+        --red-alert-text: #7f1d1d;
+        --amber-text: #92400e;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: var(--font-sans);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        transition: background-color 200ms ease, color 200ms ease;
+      }
+
+      html.dark body {
+        color: #ffffff;
+        background-color: var(--navy-core);
+        background-image:
+          radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.12) 0%, transparent 55%),
+          url("data:image/svg+xml,%3Csvg width='56' height='56' viewBox='0 0 56 56' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C9A227' stroke-opacity='0.065' stroke-width='1'%3E%3Cpath d='M28 0L56 28L28 56L0 28Z'/%3E%3Cpath d='M28 10L46 28L28 46L10 28Z'/%3E%3Ccircle cx='28' cy='28' r='2'/%3E%3C/g%3E%3C/svg%3E");
+      }
+
+      html:not(.dark) body {
+        color: var(--navy-core);
+        background-color: var(--light-canvas);
+        background-image:
+          radial-gradient(circle at 50% 0%, rgba(201, 162, 39, 0.1) 0%, transparent 55%),
+          url("data:image/svg+xml,%3Csvg width='56' height='56' viewBox='0 0 56 56' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%230A1931' stroke-opacity='0.04' stroke-width='1'%3E%3Cpath d='M28 0L56 28L28 56L0 28Z'/%3E%3Cpath d='M28 10L46 28L28 46L10 28Z'/%3E%3Ccircle cx='28' cy='28' r='2'/%3E%3C/g%3E%3C/svg%3E");
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button,
+      input,
+      select,
+      textarea {
+        font-family: inherit;
+      }
+
+      button {
+        cursor: pointer;
+      }
+
+      .font-display {
+        font-family: var(--font-display);
+      }
+
+      .font-mono-num {
+        font-family: var(--font-mono);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .hidden {
+        display: none !important;
+      }
+
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+
+      /* Header */
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        border-bottom: 1px solid rgba(201, 162, 39, 0.35);
+        background-color: rgba(253, 251, 246, 0.95);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        transition: background-color 200ms ease, border-color 200ms ease;
+      }
+
+      html.dark .site-header {
+        background-color: rgba(7, 19, 38, 0.95);
+      }
+
+      .header-inner {
+        margin: 0 auto;
+        display: flex;
+        max-width: 64rem;
+        align-items: center;
+        justify-content: space-between;
+        gap: 2rem;
+        padding: 0.75rem 1rem;
+      }
+
+      .brand-link {
+        display: flex;
+        flex-shrink: 0;
+        align-items: center;
+        gap: 0.75rem;
+        white-space: nowrap;
+        border-radius: 0.375rem;
+      }
+
+      .brand-link:focus-visible,
+      .theme-toggle:focus-visible,
+      .step-btn:focus-visible,
+      .faq-trigger:focus-visible,
+      .btn-whatsapp-contact:focus-visible,
+      .floating-wa-btn:focus-visible,
+      .popup-close-btn:focus-visible,
+      .popup-btn:focus-visible,
+      .btn-submit:focus-visible,
+      .btn-upload-zone:focus-visible,
+      .btn-reset:focus-visible,
+      .btn-retry:focus-visible,
+      .btn-remove-photo:focus-visible {
+        outline: none;
+        box-shadow: 0 0 0 2px var(--gold-primary);
+      }
+
+      .brand-logo-wrap {
+        position: relative;
+        display: flex;
+        height: 2.75rem;
+        width: 2.75rem;
+        flex-shrink: 0;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        border-radius: 9999px;
+        border: 1px solid var(--gold-primary);
+        background-color: var(--navy-core);
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+      }
+
+      .logo-img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .logo-fallback-icon {
+        position: absolute;
+        inset: 0;
+        margin: auto;
+        display: none;
+        color: var(--gold-bright);
+      }
+
+      .brand-wordmark {
+        font-family: var(--font-display);
+        font-size: 1.125rem;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+        color: var(--navy-core);
+      }
+
+      html.dark .brand-wordmark {
+        color: var(--gold-champagne);
+      }
+
+      .header-nav {
+        display: none;
+        align-items: center;
+        gap: 1.5rem;
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: rgba(10, 25, 49, 0.8);
+      }
+
+      html.dark .header-nav {
+        color: var(--slate-200);
+      }
+
+      .header-nav a {
+        white-space: nowrap;
+        flex-shrink: 0;
+        padding: 0.25rem 0;
+        border-bottom: 1px solid transparent;
+        transition: color 150ms ease, border-color 150ms ease;
+      }
+
+      .header-nav a:hover {
+        border-bottom-color: var(--gold-primary);
+        color: var(--navy-core);
+      }
+
+      html.dark .header-nav a:hover {
+        color: var(--gold-champagne);
+      }
+
+      .theme-toggle {
+        display: inline-flex;
+        height: 2.5rem;
+        flex-shrink: 0;
+        align-items: center;
+        gap: 0.5rem;
+        white-space: nowrap;
+        border-radius: 0.5rem;
+        border: 1px solid rgba(201, 162, 39, 0.6);
+        background-color: rgba(10, 25, 49, 0.05);
+        padding: 0.5rem 1rem;
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: var(--navy-core);
+        transition: background-color 200ms ease;
+      }
+
+      .theme-toggle:hover {
+        background-color: rgba(201, 162, 39, 0.15);
+      }
+
+      html.dark .theme-toggle {
+        background-color: var(--navy-elevated);
+        color: var(--gold-champagne);
+      }
+
+      html.dark .theme-toggle:hover {
+        background-color: var(--navy-toggle-hover);
+      }
+
+      /* Hero */
+      .hero-section {
+        margin: 0 auto;
+        max-width: 56rem;
+        padding: 2rem 1rem 1.5rem;
+      }
+
+      .hero-card {
+        position: relative;
+        overflow: hidden;
+        border-radius: 1rem;
+        border: 1px solid var(--gold-primary);
+        background-color: #ffffff;
+        padding: 0.5rem;
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        transition: background-color 200ms ease;
+      }
+
+      html.dark .hero-card {
+        background-color: var(--navy-card);
+        box-shadow: 0 20px 50px -12px rgba(0, 0, 0, 0.65);
+      }
+
+      .hero-inner-frame {
+        border-radius: 0.75rem;
+        border: 1px solid rgba(201, 162, 39, 0.3);
+        padding: 2rem 1.5rem;
+        text-align: center;
+      }
+
+      .hero-emblem {
+        position: relative;
+        margin: 0 auto 1.25rem;
+        display: flex;
+        height: 6rem;
+        width: 6rem;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        border-radius: 9999px;
+        border: 2px solid var(--gold-primary);
+        background-color: var(--navy-core);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+      }
+
+      .hero-title {
+        margin: 0 auto;
+        max-width: 42rem;
+        font-family: var(--font-display);
+        font-size: clamp(2rem, 4.2vw, 3.25rem);
+        line-height: 1.12;
+        font-weight: 700;
+        letter-spacing: 0.025em;
+        text-wrap: balance;
+        color: var(--navy-core);
+      }
+
+      html.dark .hero-title {
+        color: var(--gold-champagne);
+      }
+
+      .hero-divider {
+        margin: 1rem auto;
+        height: 1px;
+        width: 6rem;
+        background: linear-gradient(to right, transparent, var(--gold-primary), transparent);
+      }
+
+      .hero-subtitle {
+        margin: 0 auto;
+        max-width: 36rem;
+        font-size: 1.125rem;
+        font-weight: 600;
+        color: var(--navy-core);
+      }
+
+      html.dark .hero-subtitle {
+        color: #ffffff;
+      }
+
+      .hero-desc {
+        margin: 0.625rem auto 0;
+        max-width: 32rem;
+        font-size: 0.875rem;
+        line-height: 1.6;
+        color: rgba(10, 25, 49, 0.75);
+      }
+
+      html.dark .hero-desc {
+        color: var(--slate-300);
+      }
+
+      .trust-grid {
+        margin: 1.5rem auto 0;
+        display: grid;
+        max-width: 48rem;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+
+      .trust-item {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.625rem;
+        padding: 0.5rem 0;
+        text-align: center;
+      }
+
+      .trust-icon {
+        width: 1.25rem;
+        height: 1.25rem;
+        flex-shrink: 0;
+        color: var(--gold-primary);
+      }
+
+      html.dark .trust-icon {
+        color: var(--gold-bright);
+      }
+
+      .trust-label {
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: var(--navy-core);
+      }
+
+      html.dark .trust-label {
+        color: #ffffff;
+      }
+
+      /* Form Section & Step Indicator */
+      .form-section {
+        margin: 0 auto;
+        max-width: 48rem;
+        padding: 1rem;
+      }
+
+      .steps-nav {
+        margin-bottom: 2rem;
+      }
+
+      .steps-list {
+        margin: 0 auto;
+        padding: 0;
+        list-style: none;
+        display: grid;
+        max-width: 42rem;
+        grid-template-columns: repeat(3, 1fr);
+        align-items: start;
+        gap: 0.5rem;
+      }
+
+      .step-item {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .step-connector {
+        position: absolute;
+        top: 1.25rem;
+        left: calc(50% + 1.5rem);
+        right: calc(-50% + 1.5rem);
+        height: 2px;
+        background-color: rgba(10, 25, 49, 0.15);
+        transition: background-color 200ms ease;
+      }
+
+      html.dark .step-connector {
+        background-color: var(--slate-700);
+      }
+
+      .step-connector.done {
+        background-color: var(--gold-primary);
+      }
+
+      .step-btn {
+        position: relative;
+        z-index: 10;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+        border: none;
+        background: transparent;
+        padding: 0.25rem 0.5rem;
+        border-radius: 0.5rem;
+      }
+
+      .step-circle {
+        display: flex;
+        height: 2.5rem;
+        width: 2.5rem;
+        align-items: center;
+        justify-content: center;
+        border-radius: 9999px;
+        border: 2px solid rgba(10, 25, 49, 0.25);
+        background-color: #ffffff;
+        color: rgba(10, 25, 49, 0.55);
+        font-family: var(--font-mono);
+        font-variant-numeric: tabular-nums;
+        font-size: 0.875rem;
+        font-weight: 700;
+        transition: all 200ms ease;
+      }
+
+      html.dark .step-circle {
+        border-color: #475569;
+        background-color: #0d1e3a;
+        color: var(--slate-400);
+      }
+
+      .step-circle.active {
+        border-color: var(--gold-primary);
+        background-color: var(--gold-primary);
+        color: var(--navy-core);
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+      }
+
+      .step-label {
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: rgba(10, 25, 49, 0.55);
+        transition: color 200ms ease;
+      }
+
+      html.dark .step-label {
+        color: var(--slate-400);
+      }
+
+      .step-label.active {
+        color: var(--navy-core);
+      }
+
+      html.dark .step-label.active {
+        color: var(--gold-champagne);
+      }
+
+      /* Form Cards */
+      .support-form {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+      }
+
+      .form-card {
+        border-radius: 1rem;
+        border: 1px solid rgba(201, 162, 39, 0.5);
+        background-color: var(--cream-card);
+        padding: 1.5rem;
+        box-shadow: 0 4px 12px -2px rgba(6, 17, 36, 0.14);
+        color: var(--navy-core);
+      }
+
+      .card-header {
+        margin-bottom: 1.5rem;
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        border-bottom: 1px solid rgba(201, 162, 39, 0.25);
+        padding-bottom: 1rem;
+      }
+
+      .card-icon-badge {
+        display: flex;
+        height: 2.5rem;
+        width: 2.5rem;
+        flex-shrink: 0;
+        align-items: center;
+        justify-content: center;
+        border-radius: 0.75rem;
+        background-color: var(--navy-core);
+        color: var(--gold-bright);
+      }
+
+      .card-title {
+        margin: 0;
+        font-family: var(--font-display);
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--navy-core);
+      }
+
+      .fields-stack {
+        display: flex;
+        flex-direction: column;
+        gap: 1.25rem;
+      }
+
+      .field-label {
+        margin-bottom: 0.5rem;
+        display: block;
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--navy-core);
+      }
+
+      .field-label-row {
+        margin-bottom: 0.5rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.5rem;
+      }
+
+      .field-label-row .field-label {
+        margin-bottom: 0;
+      }
+
+      .required-star {
+        color: var(--gold-primary);
+      }
+
+      .char-counter {
+        font-size: 0.75rem;
+        color: rgba(10, 25, 49, 0.6);
+      }
+
+      .field-input {
+        width: 100%;
+        border-radius: 0.75rem;
+        border: 1px solid rgba(10, 25, 49, 0.2);
+        background-color: #ffffff;
+        padding: 0.75rem 1rem;
+        font-size: 1rem;
+        color: var(--navy-core);
+        transition: border-color 150ms ease, box-shadow 150ms ease;
+      }
+
+      .field-input::placeholder {
+        color: rgba(10, 25, 49, 0.4);
+      }
+
+      .field-input:focus {
+        outline: none;
+        border-color: var(--gold-primary);
+        box-shadow: 0 0 0 2px rgba(201, 162, 39, 0.5);
+      }
+
+      .field-input:disabled {
+        background-color: #f1f5f9;
+        color: #64748b;
+        cursor: not-allowed;
+      }
+
+      .field-input.has-error {
+        border-color: var(--red-border);
+      }
+
+      textarea.field-input {
+        resize: vertical;
+        line-height: 1.6;
+      }
+
+      .field-help {
+        margin: 0.5rem 0 0;
+        font-size: 0.75rem;
+        line-height: 1.5;
+        color: rgba(10, 25, 49, 0.65);
+      }
+
+      .field-error {
+        margin: 0.375rem 0 0;
+        font-size: 0.75rem;
+        font-weight: 500;
+        color: var(--red-text);
+      }
+
+      .consent-error {
+        margin: 0.375rem 0 0;
+        font-size: 0.75rem;
+        font-weight: 500;
+        color: var(--red-text);
+      }
+
+      html.dark .consent-error {
+        color: var(--red-light);
+      }
+
+      /* Photo Upload */
+      .btn-upload-zone {
+        display: flex;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        border-radius: 0.75rem;
+        border: 1px dashed var(--gold-primary);
+        background-color: #ffffff;
+        padding: 1.75rem 1.25rem;
+        text-align: center;
+        transition: background-color 150ms ease;
+      }
+
+      .btn-upload-zone:hover:not(:disabled) {
+        background-color: rgba(201, 162, 39, 0.06);
+      }
+
+      .btn-upload-zone:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+      }
+
+      .upload-circle {
+        display: flex;
+        height: 3rem;
+        width: 3rem;
+        align-items: center;
+        justify-content: center;
+        border-radius: 9999px;
+        background-color: rgba(10, 25, 49, 0.05);
+        color: var(--gold-primary);
+      }
+
+      .upload-title {
+        font-size: 0.875rem;
+        font-weight: 700;
+        color: var(--navy-core);
+      }
+
+      .upload-count {
+        font-size: 0.75rem;
+        color: rgba(10, 25, 49, 0.6);
+      }
+
+      .file-notice {
+        margin: 0;
+        font-size: 0.75rem;
+        font-weight: 500;
+        color: var(--amber-text);
+      }
+
+      .photos-summary-banner {
+        border-radius: 0.5rem;
+        border: 1px solid rgba(201, 162, 39, 0.35);
+        background-color: var(--navy-core);
+        padding: 0.625rem 1rem;
+        text-align: center;
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: var(--gold-champagne);
+      }
+
+      .photo-list {
+        margin: 0;
+        padding: 0.25rem 0 0;
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+
+      .photo-item {
+        border-radius: 0.75rem;
+        border: 1px solid rgba(10, 25, 49, 0.15);
+        background-color: #ffffff;
+        padding: 0.875rem;
+      }
+
+      .photo-item-row {
+        display: flex;
+        align-items: center;
+        gap: 0.875rem;
+      }
+
+      .photo-thumb {
+        height: 3.5rem;
+        width: 3.5rem;
+        flex-shrink: 0;
+        border-radius: 0.5rem;
+        border: 1px solid rgba(201, 162, 39, 0.35);
+        object-fit: cover;
+      }
+
+      .photo-meta {
+        min-width: 0;
+        flex: 1;
+      }
+
+      .photo-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.5rem;
+      }
+
+      .photo-name {
+        margin: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--navy-core);
+      }
+
+      .photo-size {
+        flex-shrink: 0;
+        font-size: 0.75rem;
+        color: rgba(10, 25, 49, 0.6);
+      }
+
+      .progress-row {
+        margin-top: 0.5rem;
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+      }
+
+      .progress-track {
+        height: 0.5rem;
+        flex: 1;
+        overflow: hidden;
+        border-radius: 9999px;
+        background-color: rgba(10, 25, 49, 0.1);
+      }
+
+      .progress-fill {
+        height: 100%;
+        border-radius: 9999px;
+        background-color: var(--gold-primary);
+        transition: width 150ms ease;
+      }
+
+      .progress-fill.done {
+        background-color: var(--emerald-bar);
+      }
+
+      .progress-fill.error {
+        background-color: var(--red-border);
+      }
+
+      .progress-pct {
+        width: 2.5rem;
+        text-align: right;
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: var(--navy-core);
+      }
+
+      .photo-done-label {
+        margin: 0.375rem 0 0;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.25rem;
+        font-size: 0.75rem;
+        font-weight: 700;
+        color: var(--emerald-text);
+      }
+
+      .photo-error-row {
+        margin-top: 0.5rem;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.5rem;
+      }
+
+      .photo-error-text {
+        margin: 0;
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: var(--red-text);
+      }
+
+      .btn-retry {
+        display: inline-flex;
+        min-height: 2.25rem;
+        align-items: center;
+        gap: 0.375rem;
+        white-space: nowrap;
+        border: none;
+        border-radius: 0.5rem;
+        background-color: var(--navy-core);
+        padding: 0.375rem 0.75rem;
+        font-size: 0.75rem;
+        font-weight: 700;
+        color: var(--gold-champagne);
+        transition: background-color 150ms ease;
+      }
+
+      .btn-retry:hover:not(:disabled) {
+        background-color: var(--navy-hover);
+      }
+
+      .btn-retry:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+      }
+
+      .btn-remove-photo {
+        display: flex;
+        height: 2.5rem;
+        width: 2.5rem;
+        flex-shrink: 0;
+        align-items: center;
+        justify-content: center;
+        border: none;
+        border-radius: 0.5rem;
+        background: transparent;
+        color: rgba(10, 25, 49, 0.55);
+        transition: background-color 150ms ease, color 150ms ease;
+      }
+
+      .btn-remove-photo:hover {
+        background-color: var(--red-bg);
+        color: var(--red-text);
+      }
+
+      /* Privacy & Consent */
+      .privacy-stack {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .privacy-box {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.75rem;
+        border-radius: 0.75rem;
+        border: 1px solid rgba(10, 25, 49, 0.15);
+        background-color: var(--privacy-bg-light);
+        padding: 0.875rem 1rem;
+        color: rgba(10, 25, 49, 0.85);
+      }
+
+      html.dark .privacy-box {
+        border-color: var(--slate-700);
+        background-color: #0d1e3a;
+        color: var(--slate-200);
+      }
+
+      .privacy-text {
+        margin: 0;
+        font-size: 0.75rem;
+        line-height: 1.55;
+      }
+
+      .consent-label {
+        display: flex;
+        cursor: pointer;
+        align-items: flex-start;
+        gap: 0.75rem;
+        border-radius: 0.75rem;
+        border: 1px solid rgba(201, 162, 39, 0.4);
+        background-color: var(--cream-card);
+        padding: 0.875rem 1rem;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+      }
+
+      .consent-checkbox {
+        margin-top: 0.125rem;
+        height: 1.25rem;
+        width: 1.25rem;
+        flex-shrink: 0;
+        accent-color: var(--gold-primary);
+        cursor: pointer;
+      }
+
+      .consent-text {
+        font-size: 0.875rem;
+        font-weight: 500;
+        line-height: 1.4;
+        color: var(--navy-core);
+      }
+
+      .message-error-box {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+        border-radius: 0.75rem;
+        border: 1px solid var(--red-light);
+        background-color: var(--red-bg);
+        padding: 1rem 1.25rem;
+        color: var(--red-alert-text);
+      }
+
+      .message-error-box p {
+        margin: 0;
+        font-size: 0.875rem;
+        font-weight: 600;
+      }
+
+      /* Submit Button */
+      .btn-submit {
+        display: flex;
+        min-height: 3.375rem;
+        width: 100%;
+        align-items: center;
+        justify-content: center;
+        gap: 0.625rem;
+        border: none;
+        border-radius: 0.75rem;
+        background: linear-gradient(to right, var(--gold-primary), var(--gold-bright), var(--gold-primary));
+        padding: 1rem 1.5rem;
+        font-size: 1rem;
+        font-weight: 700;
+        color: var(--navy-core);
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.25);
+        transition: filter 200ms ease, opacity 200ms ease;
+      }
+
+      .btn-submit:hover:not(:disabled) {
+        filter: brightness(1.05);
+      }
+
+      .btn-submit:disabled {
+        cursor: not-allowed;
+        opacity: 0.75;
+      }
+
+      .spin {
+        animation: spin 1s linear infinite;
+      }
+
+      @keyframes spin {
+        from {
+          transform: rotate(0deg);
+        }
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      /* Success Card */
+      .success-section {
+        padding: 1.5rem 1rem;
+      }
+
+      .success-card {
+        margin: 0 auto;
+        max-width: 42rem;
+        border-radius: 1rem;
+        border: 2px solid var(--gold-primary);
+        background-color: var(--navy-card);
+        padding: 2rem;
+        text-align: center;
+        color: #ffffff;
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.55);
+      }
+
+      .success-icon-circle {
+        margin: 0 auto 1.5rem;
+        display: flex;
+        height: 5rem;
+        width: 5rem;
+        align-items: center;
+        justify-content: center;
+        border-radius: 9999px;
+        border: 2px solid var(--gold-bright);
+        background-color: var(--navy-elevated);
+        color: var(--gold-champagne);
+      }
+
+      .success-title {
+        margin: 0;
+        font-family: var(--font-display);
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--gold-champagne);
+      }
+
+      .ticket-box {
+        margin: 1.5rem auto 0;
+        max-width: 28rem;
+        border-radius: 0.75rem;
+        border: 1px solid rgba(201, 162, 39, 0.45);
+        background-color: var(--navy-core);
+        padding: 1rem 1.5rem;
+      }
+
+      .ticket-box p {
+        margin: 0;
+        font-size: 1rem;
+        line-height: 1.6;
+        color: #ffffff;
+      }
+
+      .ticket-id-highlight {
+        font-weight: 700;
+        color: var(--gold-champagne);
+      }
+
+      .success-desc {
+        margin: 1.25rem auto 0;
+        max-width: 32rem;
+        font-size: 0.875rem;
+        line-height: 1.6;
+        color: var(--slate-200);
+      }
+
+      .success-actions {
+        margin-top: 2rem;
+      }
+
+      .btn-reset {
+        display: inline-flex;
+        min-height: 3rem;
+        align-items: center;
+        justify-content: center;
+        gap: 0.625rem;
+        white-space: nowrap;
+        border: none;
+        border-radius: 0.75rem;
+        background-color: var(--gold-bright);
+        padding: 0.75rem 1.75rem;
+        font-size: 0.875rem;
+        font-weight: 700;
+        color: var(--navy-core);
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.25);
+        transition: background-color 200ms ease;
+      }
+
+      .btn-reset:hover {
+        background-color: var(--gold-champagne);
+      }
+
+      /* FAQ & Contact */
+      .faq-contact-wrap {
+        margin: 3.5rem auto 0;
+        max-width: 48rem;
+        padding: 0 1rem;
+        display: flex;
+        flex-direction: column;
+        gap: 3rem;
+      }
+
+      .section-heading {
+        margin: 0 0 1.5rem;
+        text-align: center;
+        font-family: var(--font-display);
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--navy-core);
+      }
+
+      html.dark .section-heading {
+        color: var(--gold-champagne);
+      }
+
+      .faq-list {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+
+      .faq-item {
+        overflow: hidden;
+        border-radius: 0.75rem;
+        border: 1px solid rgba(201, 162, 39, 0.45);
+        background-color: var(--cream-card);
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+      }
+
+      .faq-trigger {
+        display: flex;
+        width: 100%;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        border: none;
+        background: transparent;
+        padding: 1rem 1.25rem;
+        text-align: left;
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--navy-core);
+        transition: background-color 150ms ease;
+      }
+
+      .faq-trigger:hover {
+        background-color: rgba(201, 162, 39, 0.1);
+      }
+
+      .faq-chevron {
+        height: 1.25rem;
+        width: 1.25rem;
+        flex-shrink: 0;
+        color: var(--gold-primary);
+        transition: transform 200ms ease;
+      }
+
+      .faq-trigger[aria-expanded="true"] .faq-chevron {
+        transform: rotate(180deg);
+      }
+
+      .faq-answer {
+        border-top: 1px solid rgba(201, 162, 39, 0.2);
+        padding: 1rem 1.25rem;
+        font-size: 0.875rem;
+        line-height: 1.6;
+        color: rgba(10, 25, 49, 0.8);
+      }
+
+      .contact-card {
+        border-radius: 1rem;
+        border: 1px solid rgba(201, 162, 39, 0.55);
+        background-color: var(--cream-card);
+        padding: 1.75rem;
+        text-align: center;
+        box-shadow: 0 4px 12px -2px rgba(6, 17, 36, 0.14);
+      }
+
+      .contact-title {
+        margin: 0;
+        font-family: var(--font-display);
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--navy-core);
+      }
+
+      .contact-desc {
+        margin: 0.5rem auto 0;
+        max-width: 28rem;
+        font-size: 0.875rem;
+        color: rgba(10, 25, 49, 0.75);
+      }
+
+      .contact-action {
+        margin-top: 1.5rem;
+      }
+
+      .btn-whatsapp-contact {
+        display: inline-flex;
+        min-height: 3rem;
+        align-items: center;
+        justify-content: center;
+        gap: 0.625rem;
+        white-space: nowrap;
+        border-radius: 0.75rem;
+        background-color: var(--navy-core);
+        padding: 0.75rem 1.75rem;
+        font-size: 0.875rem;
+        font-weight: 700;
+        color: var(--gold-champagne);
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+        transition: background-color 200ms ease;
+      }
+
+      .btn-whatsapp-contact:hover {
+        background-color: var(--navy-hover);
+      }
+
+      /* Footer */
+      .site-footer {
+        margin-top: 4rem;
+        border-top: 1px solid rgba(201, 162, 39, 0.4);
+        background-color: var(--navy-deep);
+        padding: 2rem 1rem 6rem;
+        text-align: center;
+        color: var(--gold-champagne);
+      }
+
+      .footer-text {
+        margin: 0 auto;
+        max-width: 56rem;
+        font-family: var(--font-display);
+        font-size: 0.875rem;
+        font-weight: 600;
+        letter-spacing: 0.025em;
+      }
+
+      /* Floating WhatsApp */
+      .floating-wa-wrap {
+        position: fixed;
+        right: 1rem;
+        bottom: 5rem;
+        z-index: 40;
+      }
+
+      .floating-wa-tooltip {
+        pointer-events: none;
+        position: absolute;
+        right: 100%;
+        top: 50%;
+        margin-right: 0.75rem;
+        transform: translateY(-50%);
+        white-space: nowrap;
+        border-radius: 0.5rem;
+        border: 1px solid rgba(201, 162, 39, 0.4);
+        background-color: var(--navy-card);
+        padding: 0.375rem 0.75rem;
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: #ffffff;
+        opacity: 0;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+        transition: opacity 200ms ease;
+      }
+
+      .floating-wa-wrap:hover .floating-wa-tooltip {
+        opacity: 1;
+      }
+
+      .floating-wa-btn {
+        position: relative;
+        display: flex;
+        height: 3.5rem;
+        width: 3.5rem;
+        align-items: center;
+        justify-content: center;
+        border-radius: 9999px;
+        background-color: var(--emerald);
+        color: #ffffff;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.35);
+        transition: transform 200ms ease;
+      }
+
+      .floating-wa-btn:hover {
+        transform: scale(1.05);
+      }
+
+      .floating-wa-pulse {
+        position: absolute;
+        inset: 0;
+        border-radius: 9999px;
+        background-color: rgba(37, 211, 102, 0.45);
+        animation: ping 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+      }
+
+      @keyframes ping {
+        75%,
+        100% {
+          transform: scale(1.6);
+          opacity: 0;
+        }
+      }
+
+      /* Mobile Sticky Bottom Bar */
+      .mobile-sticky-bar {
+        position: fixed;
+        inset: auto 0 0 0;
+        z-index: 40;
+        border-top: 1px solid rgba(201, 162, 39, 0.5);
+        background-color: rgba(7, 20, 40, 0.95);
+        padding: 0.5rem 0.75rem;
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+      }
+
+      .mobile-sticky-grid {
+        margin: 0 auto;
+        display: grid;
+        max-width: 28rem;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.625rem;
+      }
+
+      .mobile-btn-report {
+        display: flex;
+        min-height: 2.75rem;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        white-space: nowrap;
+        border: none;
+        border-radius: 0.5rem;
+        background-color: var(--gold-bright);
+        padding: 0.5rem 0.75rem;
+        font-size: 0.75rem;
+        font-weight: 700;
+        color: var(--navy-core);
+      }
+
+      .mobile-btn-wa {
+        display: flex;
+        min-height: 2.75rem;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        white-space: nowrap;
+        border-radius: 0.5rem;
+        border: 1px solid var(--gold-primary);
+        background-color: var(--navy-elevated);
+        padding: 0.5rem 0.75rem;
+        font-size: 0.75rem;
+        font-weight: 700;
+        color: var(--gold-champagne);
+      }
+
+      /* Centered Invite Popup (NEVER bottom sheet) */
+      .popup-backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 50;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: rgba(6, 17, 36, 0.62);
+        padding: 1rem;
+        backdrop-filter: blur(2px);
+        -webkit-backdrop-filter: blur(2px);
+      }
+
+      .popup-dialog {
+        position: relative;
+        width: 100%;
+        max-width: 28rem;
+        max-height: calc(100vh - 2rem);
+        overflow-y: auto;
+        border-radius: 1rem;
+        border: 2px solid var(--gold-primary);
+        background-color: var(--navy-card);
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.65);
+      }
+
+      .popup-header {
+        position: relative;
+        padding: 1.25rem 3rem 1rem 1.25rem;
+      }
+
+      .popup-close-btn {
+        position: absolute;
+        top: 0.875rem;
+        right: 0.875rem;
+        display: flex;
+        height: 2.25rem;
+        width: 2.25rem;
+        align-items: center;
+        justify-content: center;
+        border-radius: 9999px;
+        border: 1px solid rgba(201, 162, 39, 0.4);
+        background-color: var(--navy-core);
+        color: var(--gold-champagne);
+        transition: background-color 150ms ease;
+      }
+
+      .popup-close-btn:hover {
+        background-color: var(--navy-hover);
+      }
+
+      .popup-title {
+        margin: 0;
+        font-family: var(--font-display);
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--gold-champagne);
+      }
+
+      .popup-desc {
+        margin: 0.375rem 0 0;
+        font-size: 0.75rem;
+        line-height: 1.55;
+        color: var(--slate-200);
+      }
+
+      .popup-card {
+        margin: 0 0.75rem 0.75rem;
+        border-radius: 0.75rem;
+        background-color: #ffffff;
+        padding: 1rem;
+        color: var(--navy-core);
+        display: flex;
+        flex-direction: column;
+        gap: 0.875rem;
+      }
+
+      .popup-link-box {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        border-radius: 0.5rem;
+        border: 1px solid rgba(201, 162, 39, 0.5);
+        background-color: var(--cream-card);
+        padding: 0.5rem;
+      }
+
+      .popup-link-text {
+        min-width: 0;
+        flex: 1;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        padding: 0 0.375rem;
+        font-size: 0.75rem;
+        font-weight: 500;
+        color: var(--navy-core);
+        user-select: all;
+      }
+
+      .popup-copy-inline {
+        display: inline-flex;
+        flex-shrink: 0;
+        align-items: center;
+        gap: 0.375rem;
+        white-space: nowrap;
+        border: none;
+        border-radius: 0.5rem;
+        background-color: var(--navy-core);
+        padding: 0.5rem 0.75rem;
+        font-size: 0.75rem;
+        font-weight: 700;
+        color: var(--gold-champagne);
+        transition: background-color 150ms ease;
+      }
+
+      .popup-copy-inline:hover {
+        background-color: var(--navy-hover);
+      }
+
+      .popup-share-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+      }
+
+      .popup-btn {
+        display: inline-flex;
+        min-height: 2.625rem;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        white-space: nowrap;
+        border: none;
+        border-radius: 0.5rem;
+        padding: 0.5rem 0.875rem;
+        font-size: 0.75rem;
+        font-weight: 700;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+        transition: background-color 150ms ease;
+      }
+
+      .popup-btn-wa {
+        background-color: var(--emerald);
+        color: #ffffff;
+      }
+
+      .popup-btn-wa:hover {
+        background-color: var(--emerald-hover);
+      }
+
+      .popup-btn-tg {
+        background-color: var(--telegram-blue);
+        color: #ffffff;
+      }
+
+      .popup-btn-tg:hover {
+        background-color: var(--telegram-blue-hover);
+      }
+
+      .popup-btn-fb {
+        background-color: var(--facebook-blue);
+        color: #ffffff;
+      }
+
+      .popup-btn-fb:hover {
+        background-color: var(--facebook-blue-hover);
+      }
+
+      .popup-btn-copy {
+        border: 1px solid var(--gold-primary);
+        background-color: var(--cream-card);
+        color: var(--navy-core);
+      }
+
+      .popup-btn-copy:hover {
+        background-color: rgba(201, 162, 39, 0.15);
+      }
+
+      /* Responsive Breakpoints */
+      @media (min-width: 640px) {
+        .header-inner {
+          padding: 0.75rem 1.5rem;
+        }
+        .brand-wordmark {
+          font-size: 1.25rem;
+        }
+        .hero-section {
+          padding: 3rem 1.5rem 2rem;
+        }
+        .hero-inner-frame {
+          padding: 2.75rem 3rem;
+        }
+        .hero-emblem {
+          height: 7rem;
+          width: 7rem;
+        }
+        .hero-subtitle {
+          font-size: 1.25rem;
+        }
+        .hero-desc {
+          font-size: 1rem;
+        }
+        .trust-grid {
+          grid-template-columns: repeat(3, 1fr);
+          gap: 1.5rem;
+        }
+        .form-section {
+          padding: 1rem 1.5rem;
+        }
+        .steps-list {
+          gap: 1rem;
+        }
+        .step-label {
+          font-size: 0.875rem;
+        }
+        .form-card {
+          padding: 2rem;
+        }
+        .card-title {
+          font-size: 1.5rem;
+        }
+        .field-help,
+        .privacy-text {
+          font-size: 0.875rem;
+        }
+        .upload-title {
+          font-size: 1rem;
+        }
+        .photos-summary-banner {
+          font-size: 0.875rem;
+        }
+        .btn-submit {
+          font-size: 1.125rem;
+        }
+        .success-section {
+          padding: 1.5rem;
+        }
+        .success-card {
+          padding: 3rem;
+        }
+        .success-title {
+          font-size: 1.875rem;
+        }
+        .ticket-box p {
+          font-size: 1.125rem;
+        }
+        .success-desc,
+        .btn-reset {
+          font-size: 1rem;
+        }
+        .faq-contact-wrap {
+          padding: 0 1.5rem;
+        }
+        .section-heading,
+        .contact-title {
+          font-size: 1.875rem;
+        }
+        .faq-trigger,
+        .faq-answer {
+          padding: 1rem 1.5rem;
+          font-size: 1rem;
+        }
+        .contact-card {
+          padding: 2.25rem;
+        }
+        .contact-desc,
+        .btn-whatsapp-contact,
+        .footer-text {
+          font-size: 1rem;
+        }
+        .popup-title {
+          font-size: 1.5rem;
+        }
+        .popup-desc,
+        .popup-link-text {
+          font-size: 0.875rem;
+        }
+        .popup-card {
+          margin: 0 1rem 1rem;
+          padding: 1.25rem;
+        }
+        .popup-share-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (min-width: 768px) {
+        .header-nav {
+          display: flex;
+        }
+        .site-footer {
+          padding-bottom: 2rem;
+        }
+        .floating-wa-wrap {
+          right: 1.5rem;
+          bottom: 1.5rem;
+        }
+        .mobile-sticky-bar {
+          display: none;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .floating-wa-pulse {
+          animation: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#top" class="brand-link">
+          <span class="brand-logo-wrap">
+            <img
+              src="./assets/aistudio/WhatsApp_Image_2026-11-28_at_04.14.09_b1648501.jpeg"
+              alt="FLASHLY FLEET loqosu"
+              referrerpolicy="no-referrer"
+              class="logo-img"
+              data-fallback="./public/assets/aistudio/WhatsApp_Image_2026-11-28_at_04.14.09_b1648501.jpeg"
+            />
+            <svg
+              aria-hidden="true"
+              class="logo-fallback-icon"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+            </svg>
+          </span>
+          <span class="brand-wordmark">FLASHLY FLEET</span>
+        </a>
+
+        <nav aria-label="Əsas naviqasiya" class="header-nav">
+          <a href="#muraciet">Müraciət</a>
+          <a href="#suallar">Suallar</a>
+          <a href="#elaqe">Əlaqə</a>
+        </nav>
+
+        <button
+          type="button"
+          id="themeToggleBtn"
+          aria-label="İşıqlı rejimə keç"
+          class="theme-toggle"
+        >
+          <svg
+            id="sunIcon"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#D4AF37"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2" />
+            <path d="M12 20v2" />
+            <path d="m4.93 4.93 1.41 1.41" />
+            <path d="m17.66 17.66 1.41 1.41" />
+            <path d="M2 12h2" />
+            <path d="M20 12h2" />
+            <path d="m6.34 17.66-1.41 1.41" />
+            <path d="m19.07 4.93-1.41 1.41" />
+          </svg>
+          <svg
+            id="moonIcon"
+            class="hidden"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#C9A227"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+          <span id="themeToggleLabel">İşıqlı</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section id="top" class="hero-section">
+        <div class="hero-card">
+          <div class="hero-inner-frame">
+            <div class="hero-emblem">
+              <img
+                src="./assets/aistudio/WhatsApp_Image_2026-11-28_at_04.14.09_b1648501.jpeg"
+                alt="FLASHLY FLEET rəsmi gerbi"
+                referrerpolicy="no-referrer"
+                class="logo-img"
+                data-fallback="./public/assets/aistudio/WhatsApp_Image_2026-11-28_at_04.14.09_b1648501.jpeg"
+              />
+              <svg
+                aria-hidden="true"
+                class="logo-fallback-icon"
+                width="40"
+                height="40"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+              </svg>
+            </div>
+
+            <h1 class="hero-title">KURYER PROBLEMİ</h1>
+            <div aria-hidden="true" class="hero-divider"></div>
+            <p class="hero-subtitle">Aktiv Kuryerlər Üçün Rəsmi Dəstək Xidməti</p>
+            <p class="hero-desc">Müraciətiniz birbaşa flit rəhbərliyinə çatır.</p>
+          </div>
+        </div>
+
+        <div class="trust-grid">
+          <div class="trust-item">
+            <svg
+              aria-hidden="true"
+              class="trust-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+            <span class="trust-label">Rəsmi Müraciət</span>
+          </div>
+
+          <div class="trust-item">
+            <svg
+              aria-hidden="true"
+              class="trust-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
+              <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+            </svg>
+            <span class="trust-label">Məxfi Saxlanılır</span>
+          </div>
+
+          <div class="trust-item">
+            <svg
+              aria-hidden="true"
+              class="trust-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="12 6 12 12 16 14" />
+            </svg>
+            <span class="trust-label">Sürətli Baxış</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- FORM SECTION -->
+      <section id="muraciet" class="form-section">
+        <nav aria-label="Müraciət mərhələləri" class="steps-nav">
+          <ol class="steps-list">
+            <li class="step-item">
+              <span id="connector1" aria-hidden="true" class="step-connector"></span>
+              <button type="button" class="step-btn" data-step="1">
+                <span id="stepCircle1" class="step-circle active">1</span>
+                <span id="stepLabel1" class="step-label active">Məlumatınız</span>
+              </button>
+            </li>
+            <li class="step-item">
+              <span id="connector2" aria-hidden="true" class="step-connector"></span>
+              <button type="button" class="step-btn" data-step="2">
+                <span id="stepCircle2" class="step-circle">2</span>
+                <span id="stepLabel2" class="step-label">Probleminiz</span>
+              </button>
+            </li>
+            <li class="step-item">
+              <button type="button" class="step-btn" data-step="3">
+                <span id="stepCircle3" class="step-circle">3</span>
+                <span id="stepLabel3" class="step-label">Göndər</span>
+              </button>
+            </li>
+          </ol>
+        </nav>
+
+        <form id="supportForm" novalidate class="support-form">
+          <!-- CARD 1: 1. Məlumatınız -->
+          <div id="step1Card" class="form-card">
+            <div class="card-header">
+              <span class="card-icon-badge">
+                <svg
+                  aria-hidden="true"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                  <circle cx="12" cy="7" r="4" />
+                </svg>
+              </span>
+              <h2 class="card-title">1. Məlumatınız</h2>
+            </div>
+
+            <div class="fields-stack">
+              <div>
+                <label for="fullName" class="field-label">
+                  Ad, Soyad <span class="required-star">*</span>
+                </label>
+                <input
+                  id="fullName"
+                  name="fullName"
+                  type="text"
+                  required
+                  placeholder="Adınızı və soyadınızı yazın"
+                  class="field-input"
+                />
+                <p id="err-fullName" class="field-error hidden" role="alert"></p>
+              </div>
+
+              <div>
+                <label for="accountPhone" class="field-label">
+                  Hesabdakı nömrə <span class="required-star">*</span>
+                </label>
+                <input
+                  id="accountPhone"
+                  name="accountPhone"
+                  type="tel"
+                  required
+                  placeholder="Wolt hesabınızdakı nömrəni yazın"
+                  class="field-input"
+                />
+                <p id="err-accountPhone" class="field-error hidden" role="alert"></p>
+              </div>
+
+              <div>
+                <label for="whatsappPhone" class="field-label">
+                  WhatsApp nömrəsi <span class="required-star">*</span>
+                </label>
+                <input
+                  id="whatsappPhone"
+                  name="whatsappPhone"
+                  type="tel"
+                  required
+                  placeholder="WhatsApp nömrənizi yazın"
+                  class="field-input"
+                />
+                <p id="err-whatsappPhone" class="field-error hidden" role="alert"></p>
+              </div>
+
+              <div>
+                <label for="courierId" class="field-label">
+                  Kuryer ID nömrəsi <span class="required-star">*</span>
+                </label>
+                <input
+                  id="courierId"
+                  name="courierId"
+                  type="text"
+                  required
+                  placeholder="Kuryer ID nömrənizi yazın"
+                  class="field-input"
+                />
+                <p class="field-help">
+                  ID nömrənizi Wolt tətbiqində profil hissəsində tapa bilərsiniz.
+                </p>
+                <p id="err-courierId" class="field-error hidden" role="alert"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 2: 2. Probleminiz -->
+          <div id="step2Card" class="form-card">
+            <div class="card-header">
+              <span class="card-icon-badge">
+                <svg
+                  aria-hidden="true"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="12" cy="12" r="10" />
+                  <line x1="12" x2="12" y1="8" y2="12" />
+                  <line x1="12" x2="12.01" y1="16" y2="16" />
+                </svg>
+              </span>
+              <h2 class="card-title">2. Probleminiz</h2>
+            </div>
+
+            <div class="fields-stack">
+              <div>
+                <label for="problemType" class="field-label">
+                  Problemin növü <span class="required-star">*</span>
+                </label>
+                <select id="problemType" name="problemType" required class="field-input">
+                  <option value="">Problem növünü seçin</option>
+                  <option value="Hesabım bloklanıb">Hesabım bloklanıb</option>
+                  <option value="Nömrəmi dəyişmək istəyirəm">Nömrəmi dəyişmək istəyirəm</option>
+                  <option value="Gmail-i dəyişmək istəyirəm">Gmail-i dəyişmək istəyirəm</option>
+                  <option value="Nağd depoziti aktivləşdirmək istəyirəm">Nağd depoziti aktivləşdirmək istəyirəm</option>
+                  <option value="Qazanc səhv hesablanıb">Qazanc səhv hesablanıb</option>
+                  <option value="Çanta ilə bağlı problem">Çanta ilə bağlı problem</option>
+                  <option value="Tətbiqdə problem">Tətbiqdə problem</option>
+                  <option value="Digər problem">Digər problem</option>
+                </select>
+                <p id="err-problemType" class="field-error hidden" role="alert"></p>
+              </div>
+
+              <div>
+                <div class="field-label-row">
+                  <label for="description" class="field-label">
+                    Problemi ətraflı yazın <span class="required-star">*</span>
+                  </label>
+                  <span id="charCounter" class="font-mono-num char-counter">0 / 500 simvol</span>
+                </div>
+                <textarea
+                  id="description"
+                  name="description"
+                  required
+                  rows="5"
+                  maxlength="500"
+                  placeholder="Probleminizi öz sözlərinizlə ətraflı yazın. Nə vaxtdan başlayıb, nə görürsünüz?"
+                  class="field-input"
+                ></textarea>
+                <p id="err-description" class="field-error hidden" role="alert"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 3: 3. Sübut / Şəkil (İstəyə bağlı) -->
+          <div id="step3Card" class="form-card">
+            <div class="card-header">
+              <span class="card-icon-badge">
+                <svg
+                  aria-hidden="true"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M16 5h6" />
+                  <path d="M19 2v6" />
+                  <path d="M21 11.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7.5" />
+                  <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+                  <circle cx="9" cy="9" r="2" />
+                </svg>
+              </span>
+              <h2 class="card-title">3. Sübut / Şəkil (İstəyə bağlı)</h2>
+            </div>
+
+            <div class="fields-stack">
+              <input
+                id="photoUpload"
+                type="file"
+                accept="image/*"
+                multiple
+                class="sr-only"
+              />
+
+              <button
+                type="button"
+                id="uploadTriggerBtn"
+                class="btn-upload-zone"
+              >
+                <span class="upload-circle">
+                  <svg
+                    aria-hidden="true"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M16 5h6" />
+                    <path d="M19 2v6" />
+                    <path d="M21 11.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7.5" />
+                    <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+                    <circle cx="9" cy="9" r="2" />
+                  </svg>
+                </span>
+                <span class="upload-title">Şəkil əlavə et</span>
+                <span id="photoCountLabel" class="font-mono-num upload-count">0 / 3 şəkil seçilib</span>
+              </button>
+
+              <p class="field-help" style="margin-top: 0;">
+                Blok ekranı, xəta mesajı və ya problemin şəklini əlavə edə bilərsiniz. Məcburi deyil.
+              </p>
+
+              <p id="fileNotice" class="file-notice hidden" role="status"></p>
+
+              <div id="photosSummaryBanner" class="photos-summary-banner hidden">
+                <span id="photosSummaryText" class="font-mono-num"></span>
+              </div>
+
+              <ul id="photoList" class="photo-list hidden"></ul>
+            </div>
+          </div>
+
+          <!-- PRIVACY NOTE & CONSENT -->
+          <div class="privacy-stack">
+            <div class="privacy-box">
+              <svg
+                aria-hidden="true"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#C9A227"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                style="flex-shrink: 0; margin-top: 2px;"
+              >
+                <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
+                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+              </svg>
+              <p class="privacy-text">
+                Məlumatlarınız yalnız müraciətinizə baxmaq üçün istifadə olunur, üçüncü şəxslərlə paylaşılmır.
+              </p>
+            </div>
+
+            <div>
+              <label class="consent-label">
+                <input id="consentCheckbox" type="checkbox" class="consent-checkbox" />
+                <span class="consent-text">
+                  Məlumatlarımın müraciətimə baxmaq üçün istifadəsinə razıyam
+                </span>
+              </label>
+              <p id="err-consent" class="consent-error hidden" role="alert"></p>
+            </div>
+          </div>
+
+          <!-- MESSAGE ERROR ALERT -->
+          <div id="messageErrorAlert" role="alert" class="message-error-box hidden">
+            <p>Xəta baş verdi, yenidən cəhd edin</p>
+            <button type="submit" id="retryMessageBtn" class="btn-retry">
+              <svg
+                aria-hidden="true"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
+                <path d="M21 3v5h-5" />
+                <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
+                <path d="M8 16H3v5" />
+              </svg>
+              <span>Yenidən Göndər</span>
+            </button>
+          </div>
+
+          <!-- SUBMIT BUTTON -->
+          <div style="padding-top: 0.25rem;">
+            <button type="submit" id="submitBtn" class="btn-submit">
+              <svg
+                id="submitSendIcon"
+                aria-hidden="true"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
+                <path d="m21.854 2.147-10.94 10.939" />
+              </svg>
+              <svg
+                id="submitSpinnerIcon"
+                class="spin hidden"
+                aria-hidden="true"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M21 12a9 9 0 1 1-6.219-8.56" />
+              </svg>
+              <span id="submitBtnText">Müraciəti Göndər</span>
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- SUCCESS SECTION -->
+      <section id="successSection" class="success-section hidden">
+        <div role="status" aria-live="polite" class="success-card">
+          <div class="success-icon-circle">
+            <svg
+              aria-hidden="true"
+              width="40"
+              height="40"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="10" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+          </div>
+
+          <h2 class="success-title">✅ Müraciətiniz Qeydə Alındı</h2>
+
+          <div class="ticket-box">
+            <p>
+              Müraciət nömrəniz:
+              <span id="successTicketId" class="font-mono-num ticket-id-highlight">#0000</span>
+              - bu nömrəni yadda saxlayın.
+            </p>
+          </div>
+
+          <p class="success-desc">
+            Müraciətiniz flit rəhbərliyinə çatdı. Yoxlanıldıqdan sonra sizinlə əlaqə saxlayacağıq.
+          </p>
+
+          <div class="success-actions">
+            <button type="button" id="newRequestBtn" class="btn-reset">
+              <svg
+                aria-hidden="true"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+                <path d="M3 3v5h5" />
+              </svg>
+              <span>Yeni Müraciət Yarat</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ & CONTACT -->
+      <div class="faq-contact-wrap">
+        <section id="suallar" aria-labelledby="faq-heading">
+          <h2 id="faq-heading" class="section-heading">Tez-tez Verilən Suallar</h2>
+          <div class="faq-list">
+            <div class="faq-item">
+              <button type="button" aria-expanded="true" class="faq-trigger">
+                <span>Müraciətimə nə vaxt baxılacaq?</span>
+                <svg
+                  aria-hidden="true"
+                  class="faq-chevron"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <div class="faq-answer">
+                Müraciətiniz qeydə alındıqdan sonra yoxlanılaraq sizinlə əlaqə saxlanılacaq.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" aria-expanded="false" class="faq-trigger">
+                <span>Şəkil əlavə etmək məcburidir?</span>
+                <svg
+                  aria-hidden="true"
+                  class="faq-chevron"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <div class="faq-answer hidden">
+                Xeyr, istəsəniz əlavə edə bilərsiniz.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" aria-expanded="false" class="faq-trigger">
+                <span>Şifrəmi yazmalıyam?</span>
+                <svg
+                  aria-hidden="true"
+                  class="faq-chevron"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <div class="faq-answer hidden">
+                Xeyr, heç vaxt şifrənizi yazmayın. Biz sizdən şifrə istəmirik.
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="elaqe" aria-labelledby="contact-heading">
+          <div class="contact-card">
+            <h2 id="contact-heading" class="contact-title">Əlaqə</h2>
+            <p class="contact-desc">
+              Əlavə sualınız yaranarsa, rəsmi dəstək xətti ilə əlaqə saxlaya bilərsiniz.
+            </p>
+            <div class="contact-action">
+              <a
+                href="https://wa.me/994998007565?text=Salam%2C%20Kuryer%20Problemi%20sayt%C4%B1ndan%20yaz%C4%B1ram"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-whatsapp-contact"
+              >
+                <svg
+                  aria-hidden="true"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#25D366"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                </svg>
+                <span>WhatsApp-a Yaz</span>
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p class="footer-text">FLASHLY FLEET - Kuryer Problemi | Rəsmi Dəstək Xidməti</p>
+    </footer>
+
+    <!-- Floating WhatsApp circular button -->
+    <div class="floating-wa-wrap">
+      <span role="tooltip" class="floating-wa-tooltip">WhatsApp-da Yaz</span>
+      <a
+        href="https://wa.me/994998007565?text=Salam%2C%20Kuryer%20Problemi%20sayt%C4%B1ndan%20yaz%C4%B1ram"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="WhatsApp-da Yaz"
+        class="floating-wa-btn"
+      >
+        <span aria-hidden="true" class="floating-wa-pulse"></span>
+        <svg
+          aria-hidden="true"
+          width="28"
+          height="28"
+          viewBox="0 0 24 24"
+          fill="#ffffff"
+          stroke="#ffffff"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          style="position: relative;"
+        >
+          <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+        </svg>
+      </a>
+    </div>
+
+    <!-- Mobile Sticky Bottom Bar -->
+    <div class="mobile-sticky-bar">
+      <div class="mobile-sticky-grid">
+        <button type="button" id="mobileGoToFormBtn" class="mobile-btn-report">
+          <svg
+            aria-hidden="true"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+            <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+            <path d="M10 9H8" />
+            <path d="M16 13H8" />
+            <path d="M16 17H8" />
+          </svg>
+          <span>Müraciət Et</span>
+        </button>
+
+        <a
+          href="https://wa.me/994998007565?text=Salam%2C%20Kuryer%20Problemi%20sayt%C4%B1ndan%20yaz%C4%B1ram"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="mobile-btn-wa"
+        >
+          <svg
+            aria-hidden="true"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#25D366"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Centered Invite Popup (appears 7s after load, once only) -->
+    <div
+      id="invitePopupBackdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="invite-popup-title"
+      class="popup-backdrop hidden"
+    >
+      <div class="popup-dialog">
+        <div class="popup-header">
+          <button type="button" id="popupCloseBtn" aria-label="Bağla" class="popup-close-btn">
+            <svg
+              aria-hidden="true"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+
+          <h2 id="invite-popup-title" class="popup-title">Dostunu Dəvət Et 🎁</h2>
+          <p class="popup-desc">
+            Dostun da kuryer olmaq istəyirsə, qeydiyyat linkini ona göndər.
+          </p>
+        </div>
+
+        <div class="popup-card">
+          <div class="popup-link-box">
+            <span id="registrationLinkText" class="popup-link-text"></span>
+            <button type="button" id="popupCopyInlineBtn" class="popup-copy-inline">
+              <svg
+                aria-hidden="true"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+              </svg>
+              <span class="copy-btn-label">Linki Kopyala</span>
+            </button>
+          </div>
+
+          <div class="popup-share-grid">
+            <a
+              id="shareWhatsappLink"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="popup-btn popup-btn-wa"
+            >
+              <svg
+                aria-hidden="true"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+              </svg>
+              <span>WhatsApp-da Göndər</span>
+            </a>
+
+            <a
+              id="shareTelegramLink"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="popup-btn popup-btn-tg"
+            >
+              <svg
+                aria-hidden="true"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
+                <path d="m21.854 2.147-10.94 10.939" />
+              </svg>
+              <span>Telegram-da Göndər</span>
+            </a>
+
+            <a
+              id="shareFacebookLink"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="popup-btn popup-btn-fb"
+            >
+              <svg
+                aria-hidden="true"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="18" cy="5" r="3" />
+                <circle cx="6" cy="12" r="3" />
+                <circle cx="18" cy="19" r="3" />
+                <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
+                <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" />
+              </svg>
+              <span>Facebook-da Paylaş</span>
+            </a>
+
+            <button type="button" id="popupCopyGridBtn" class="popup-btn popup-btn-copy">
+              <svg
+                aria-hidden="true"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#C9A227"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+              </svg>
+              <span class="copy-btn-label">Linki Kopyala</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        var TELEGRAM_BOT_TOKEN = "9214895812:AAHfg7ndXyh-eaBx-3UP6X_HJfhLKd6eazw";
+        var TELEGRAM_CHAT_ID = "9164110718";
+        var REGISTRATION_LINK = "QEYDİYYAT_LİNKİNİ_BURAYA_YAPIŞDIR";
+        var DISMISS_STORAGE_KEY = "flashly_invite_popup_dismissed";
+
+        // Logo image relative path fallback
+        var logoImgs = document.querySelectorAll(".logo-img");
+        logoImgs.forEach(function (img) {
+          img.addEventListener("error", function () {
+            var fallback = img.getAttribute("data-fallback");
+            if (fallback && img.getAttribute("data-tried-fallback") !== "1") {
+              img.setAttribute("data-tried-fallback", "1");
+              img.src = fallback;
+            } else {
+              img.style.display = "none";
+              var svg = img.parentElement && img.parentElement.querySelector(".logo-fallback-icon");
+              if (svg) svg.style.display = "block";
+            }
+          });
+        });
+
+        // Theme Toggle
+        var isDark = true;
+        var themeToggleBtn = document.getElementById("themeToggleBtn");
+        var themeToggleLabel = document.getElementById("themeToggleLabel");
+        var sunIcon = document.getElementById("sunIcon");
+        var moonIcon = document.getElementById("moonIcon");
+
+        themeToggleBtn.addEventListener("click", function () {
+          isDark = !isDark;
+          if (isDark) {
+            document.documentElement.classList.add("dark");
+            themeToggleBtn.setAttribute("aria-label", "İşıqlı rejimə keç");
+            themeToggleLabel.textContent = "İşıqlı";
+            sunIcon.classList.remove("hidden");
+            moonIcon.classList.add("hidden");
+          } else {
+            document.documentElement.classList.remove("dark");
+            themeToggleBtn.setAttribute("aria-label", "Tünd rejimə keç");
+            themeToggleLabel.textContent = "Tünd";
+            sunIcon.classList.add("hidden");
+            moonIcon.classList.remove("hidden");
+          }
+        });
+
+        // Form State
+        var fullNameInput = document.getElementById("fullName");
+        var accountPhoneInput = document.getElementById("accountPhone");
+        var whatsappPhoneInput = document.getElementById("whatsappPhone");
+        var courierIdInput = document.getElementById("courierId");
+        var problemTypeSelect = document.getElementById("problemType");
+        var descriptionTextarea = document.getElementById("description");
+        var charCounter = document.getElementById("charCounter");
+        var consentCheckbox = document.getElementById("consentCheckbox");
+
+        var photoUploadInput = document.getElementById("photoUpload");
+        var uploadTriggerBtn = document.getElementById("uploadTriggerBtn");
+        var photoCountLabel = document.getElementById("photoCountLabel");
+        var fileNoticeEl = document.getElementById("fileNotice");
+        var photosSummaryBanner = document.getElementById("photosSummaryBanner");
+        var photosSummaryText = document.getElementById("photosSummaryText");
+        var photoListEl = document.getElementById("photoList");
+
+        var supportForm = document.getElementById("supportForm");
+        var formSection = document.getElementById("muraciet");
+        var successSection = document.getElementById("successSection");
+        var successTicketIdEl = document.getElementById("successTicketId");
+        var newRequestBtn = document.getElementById("newRequestBtn");
+        var messageErrorAlert = document.getElementById("messageErrorAlert");
+        var submitBtn = document.getElementById("submitBtn");
+        var submitSendIcon = document.getElementById("submitSendIcon");
+        var submitSpinnerIcon = document.getElementById("submitSpinnerIcon");
+        var submitBtnText = document.getElementById("submitBtnText");
+
+        var step1Card = document.getElementById("step1Card");
+        var step2Card = document.getElementById("step2Card");
+        var step3Card = document.getElementById("step3Card");
+
+        var currentStep = 1;
+        var photos = [];
+        var isSubmitting = false;
+        var activeTicketId = null;
+        var messageSent = false;
+
+        function checkStep1Complete() {
+          return (
+            fullNameInput.value.trim().length > 0 &&
+            accountPhoneInput.value.trim().length > 0 &&
+            whatsappPhoneInput.value.trim().length > 0 &&
+            courierIdInput.value.trim().length > 0
+          );
+        }
+
+        function checkStep2Complete() {
+          return (
+            problemTypeSelect.value.length > 0 &&
+            descriptionTextarea.value.trim().length >= 5
+          );
+        }
+
+        function updateStepIndicator() {
+          var s1Done = checkStep1Complete();
+          var s2Done = checkStep2Complete();
+
+          var checkSvg =
+            '<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
+
+          var c1 = document.getElementById("stepCircle1");
+          var l1 = document.getElementById("stepLabel1");
+          var conn1 = document.getElementById("connector1");
+          var s1Highlight = currentStep === 1 || s1Done;
+          c1.classList.toggle("active", s1Highlight);
+          l1.classList.toggle("active", s1Highlight);
+          conn1.classList.toggle("done", s1Done);
+          c1.innerHTML = s1Done && currentStep !== 1 ? checkSvg : "1";
+
+          var c2 = document.getElementById("stepCircle2");
+          var l2 = document.getElementById("stepLabel2");
+          var conn2 = document.getElementById("connector2");
+          var s2Highlight = currentStep === 2 || s2Done;
+          c2.classList.toggle("active", s2Highlight);
+          l2.classList.toggle("active", s2Highlight);
+          conn2.classList.toggle("done", s2Done);
+          c2.innerHTML = s2Done && currentStep !== 2 ? checkSvg : "2";
+
+          var c3 = document.getElementById("stepCircle3");
+          var l3 = document.getElementById("stepLabel3");
+          var s3Highlight = currentStep === 3;
+          c3.classList.toggle("active", s3Highlight);
+          l3.classList.toggle("active", s3Highlight);
+        }
+
+        function selectStep(step, shouldScroll) {
+          currentStep = step;
+          updateStepIndicator();
+          if (shouldScroll) {
+            var target = step === 1 ? step1Card : step === 2 ? step2Card : step3Card;
+            target.scrollIntoView({ behavior: "smooth", block: "center" });
+          }
+        }
+
+        document.querySelectorAll(".step-btn").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var step = Number(btn.getAttribute("data-step"));
+            selectStep(step, true);
+          });
+        });
+
+        step1Card.addEventListener("focusin", function () {
+          selectStep(1, false);
+        });
+        step2Card.addEventListener("focusin", function () {
+          selectStep(2, false);
+        });
+        step3Card.addEventListener("focusin", function () {
+          selectStep(3, false);
+        });
+
+        function showFieldError(fieldKey, msg) {
+          var errEl = document.getElementById("err-" + fieldKey);
+          var inputEl = document.getElementById(fieldKey);
+          if (errEl) {
+            if (msg) {
+              errEl.textContent = msg;
+              errEl.classList.remove("hidden");
+            } else {
+              errEl.textContent = "";
+              errEl.classList.add("hidden");
+            }
+          }
+          if (inputEl && inputEl.classList.contains("field-input")) {
+            inputEl.classList.toggle("has-error", Boolean(msg));
+          }
+        }
+
+        [
+          [fullNameInput, "fullName"],
+          [accountPhoneInput, "accountPhone"],
+          [whatsappPhoneInput, "whatsappPhone"],
+          [courierIdInput, "courierId"],
+          [problemTypeSelect, "problemType"],
+          [descriptionTextarea, "description"],
+        ].forEach(function (pair) {
+          var el = pair[0];
+          var key = pair[1];
+          var evt = el.tagName === "SELECT" ? "change" : "input";
+          el.addEventListener(evt, function () {
+            showFieldError(key, "");
+            if (key === "description") {
+              charCounter.textContent = el.value.length + " / 500 simvol";
+            }
+            updateStepIndicator();
+          });
+        });
+
+        consentCheckbox.addEventListener("change", function () {
+          showFieldError("consent", "");
+        });
+
+        // Photo helpers
+        function formatFileSize(bytes) {
+          if (bytes < 1024) return bytes + " B";
+          if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(0) + " KB";
+          return (bytes / (1024 * 1024)).toFixed(1) + " MB";
+        }
+
+        function updatePhotoSummary() {
+          photoCountLabel.textContent = photos.length + " / 3 şəkil seçilib";
+          uploadTriggerBtn.disabled = isSubmitting || photos.length >= 3;
+
+          var doneCount = photos.filter(function (p) {
+            return p.status === "done";
+          }).length;
+          var hasProgress =
+            photos.length > 0 &&
+            (isSubmitting ||
+              photos.some(function (p) {
+                return p.status !== "idle";
+              }));
+
+          if (hasProgress) {
+            photosSummaryText.textContent =
+              "Göndərilir... " + doneCount + "/" + photos.length + " fayl göndərildi";
+            photosSummaryBanner.classList.remove("hidden");
+          } else {
+            photosSummaryBanner.classList.add("hidden");
+          }
+        }
+
+        function renderPhotoList() {
+          photoListEl.innerHTML = "";
+          if (photos.length === 0) {
+            photoListEl.classList.add("hidden");
+            updatePhotoSummary();
+            return;
+          }
+          photoListEl.classList.remove("hidden");
+
+          photos.forEach(function (item) {
+            var li = document.createElement("li");
+            li.className = "photo-item";
+
+            var row = document.createElement("div");
+            row.className = "photo-item-row";
+
+            var img = document.createElement("img");
+            img.src = item.previewUrl;
+            img.alt = item.file.name;
+            img.className = "photo-thumb";
+            row.appendChild(img);
+
+            var meta = document.createElement("div");
+            meta.className = "photo-meta";
+
+            var top = document.createElement("div");
+            top.className = "photo-top";
+
+            var nameP = document.createElement("p");
+            nameP.className = "photo-name";
+            nameP.textContent = item.file.name;
+
+            var sizeSpan = document.createElement("span");
+            sizeSpan.className = "font-mono-num photo-size";
+            sizeSpan.textContent = formatFileSize(item.file.size);
+
+            top.appendChild(nameP);
+            top.appendChild(sizeSpan);
+            meta.appendChild(top);
+
+            var progRow = document.createElement("div");
+            progRow.className = "progress-row";
+
+            var track = document.createElement("div");
+            track.className = "progress-track";
+
+            var fill = document.createElement("div");
+            fill.className =
+              "progress-fill" +
+              (item.status === "done" ? " done" : item.status === "error" ? " error" : "");
+            fill.style.width = item.progress + "%";
+            track.appendChild(fill);
+
+            var pctSpan = document.createElement("span");
+            pctSpan.className = "font-mono-num progress-pct";
+            pctSpan.textContent = item.progress + "%";
+
+            progRow.appendChild(track);
+            progRow.appendChild(pctSpan);
+            meta.appendChild(progRow);
+
+            if (item.status === "done") {
+              var doneP = document.createElement("p");
+              doneP.className = "photo-done-label";
+              doneP.innerHTML =
+                '<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>✓ Yükləndi</span>';
+              meta.appendChild(doneP);
+            }
+
+            if (item.status === "error") {
+              var errRow = document.createElement("div");
+              errRow.className = "photo-error-row";
+
+              var errP = document.createElement("p");
+              errP.className = "photo-error-text";
+              errP.textContent = "Xəta baş verdi, yenidən cəhd edin";
+
+              var retryBtn = document.createElement("button");
+              retryBtn.type = "button";
+              retryBtn.className = "btn-retry";
+              retryBtn.disabled = isSubmitting;
+              retryBtn.innerHTML =
+                '<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg><span>Yenidən Göndər</span>';
+              retryBtn.addEventListener("click", function () {
+                handleRetrySinglePhoto(item.id);
+              });
+
+              errRow.appendChild(errP);
+              errRow.appendChild(retryBtn);
+              meta.appendChild(errRow);
+            }
+
+            row.appendChild(meta);
+
+            if (item.status === "idle" && !isSubmitting) {
+              var removeBtn = document.createElement("button");
+              removeBtn.type = "button";
+              removeBtn.className = "btn-remove-photo";
+              removeBtn.setAttribute("aria-label", "Şəkli sil");
+              removeBtn.innerHTML =
+                '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>';
+              removeBtn.addEventListener("click", function () {
+                if (isSubmitting) return;
+                URL.revokeObjectURL(item.previewUrl);
+                photos = photos.filter(function (p) {
+                  return p.id !== item.id;
+                });
+                fileNoticeEl.classList.add("hidden");
+                renderPhotoList();
+              });
+              row.appendChild(removeBtn);
+            }
+
+            li.appendChild(row);
+            photoListEl.appendChild(li);
+          });
+
+          updatePhotoSummary();
+        }
+
+        uploadTriggerBtn.addEventListener("click", function () {
+          if (!isSubmitting && photos.length < 3) {
+            photoUploadInput.click();
+          }
+        });
+
+        photoUploadInput.addEventListener("change", function () {
+          var selected = Array.prototype.slice.call(photoUploadInput.files || []);
+          photoUploadInput.value = "";
+          fileNoticeEl.textContent = "";
+          fileNoticeEl.classList.add("hidden");
+
+          if (selected.length === 0) return;
+
+          var imageFiles = selected.filter(function (file) {
+            return file.type && file.type.indexOf("image/") === 0;
+          });
+
+          if (imageFiles.length < selected.length) {
+            fileNoticeEl.textContent = "Yalnız şəkil faylları əlavə edilə bilər.";
+            fileNoticeEl.classList.remove("hidden");
+          }
+
+          if (imageFiles.length === 0) return;
+
+          var remainingSlots = 3 - photos.length;
+          if (remainingSlots <= 0) {
+            fileNoticeEl.textContent = "Ən çox 3 şəkil əlavə etmək mümkündür.";
+            fileNoticeEl.classList.remove("hidden");
+            return;
+          }
+
+          var accepted = imageFiles.slice(0, remainingSlots);
+          if (imageFiles.length > remainingSlots) {
+            fileNoticeEl.textContent = "Ən çox 3 şəkil əlavə etmək mümkündür.";
+            fileNoticeEl.classList.remove("hidden");
+          }
+
+          accepted.forEach(function (file) {
+            photos.push({
+              id: Date.now() + "-" + Math.random().toString(36).slice(2, 8),
+              file: file,
+              previewUrl: URL.createObjectURL(file),
+              progress: 0,
+              status: "idle",
+            });
+          });
+
+          selectStep(3, false);
+          renderPhotoList();
+        });
+
+        function setSubmittingState(submitting) {
+          isSubmitting = submitting;
+          submitBtn.disabled = submitting;
+          if (submitting) {
+            submitSendIcon.classList.add("hidden");
+            submitSpinnerIcon.classList.remove("hidden");
+            submitBtnText.textContent = "Göndərilir, zəhmət olmasa gözləyin...";
+          } else {
+            submitSendIcon.classList.remove("hidden");
+            submitSpinnerIcon.classList.add("hidden");
+            submitBtnText.textContent = "Müraciəti Göndər";
+          }
+
+          var lockFields = submitting || messageSent;
+          fullNameInput.disabled = lockFields;
+          accountPhoneInput.disabled = lockFields;
+          whatsappPhoneInput.disabled = lockFields;
+          courierIdInput.disabled = lockFields;
+          problemTypeSelect.disabled = lockFields;
+          descriptionTextarea.disabled = lockFields;
+          consentCheckbox.disabled = lockFields;
+          renderPhotoList();
+        }
+
+        function validateForm() {
+          var valid = true;
+          var firstErrorStep = null;
+
+          if (!fullNameInput.value.trim()) {
+            showFieldError("fullName", "Bu xana məcburidir");
+            valid = false;
+            if (!firstErrorStep) firstErrorStep = 1;
+          } else {
+            showFieldError("fullName", "");
+          }
+
+          if (!accountPhoneInput.value.trim()) {
+            showFieldError("accountPhone", "Bu xana məcburidir");
+            valid = false;
+            if (!firstErrorStep) firstErrorStep = 1;
+          } else {
+            showFieldError("accountPhone", "");
+          }
+
+          if (!whatsappPhoneInput.value.trim()) {
+            showFieldError("whatsappPhone", "Bu xana məcburidir");
+            valid = false;
+            if (!firstErrorStep) firstErrorStep = 1;
+          } else {
+            showFieldError("whatsappPhone", "");
+          }
+
+          if (!courierIdInput.value.trim()) {
+            showFieldError("courierId", "Bu xana məcburidir");
+            valid = false;
+            if (!firstErrorStep) firstErrorStep = 1;
+          } else {
+            showFieldError("courierId", "");
+          }
+
+          if (!problemTypeSelect.value) {
+            showFieldError("problemType", "Zəhmət olmasa problemin növünü seçin.");
+            valid = false;
+            if (!firstErrorStep) firstErrorStep = 2;
+          } else {
+            showFieldError("problemType", "");
+          }
+
+          if (!descriptionTextarea.value.trim()) {
+            showFieldError("description", "Zəhmət olmasa probleminizi ətraflı yazın.");
+            valid = false;
+            if (!firstErrorStep) firstErrorStep = 2;
+          } else {
+            showFieldError("description", "");
+          }
+
+          if (!consentCheckbox.checked) {
+            showFieldError(
+              "consent",
+              "Davam etmək üçün məlumatların istifadəsinə razılıq verməlisiniz."
+            );
+            valid = false;
+            if (!firstErrorStep) firstErrorStep = 3;
+          } else {
+            showFieldError("consent", "");
+          }
+
+          if (!valid && firstErrorStep) {
+            selectStep(firstErrorStep, true);
+          }
+          return valid;
+        }
+
+        function sendTelegramMessage(ticketId) {
+          var text = [
+            "🆘 YENİ KURYER PROBLEMİ - #" + ticketId,
+            "Ad Soyad: " + fullNameInput.value.trim(),
+            "Hesabdakı nömrə: " + accountPhoneInput.value.trim(),
+            "WhatsApp nömrəsi: " + whatsappPhoneInput.value.trim(),
+            "Kuryer ID: " + courierIdInput.value.trim(),
+            "Problem növü: " + problemTypeSelect.value,
+            "Yazıb: " + descriptionTextarea.value.trim(),
+            "Müraciət nömrəsi: #" + ticketId,
+          ].join("\n");
+
+          return fetch(
+            "https://api.telegram.org/bot" + TELEGRAM_BOT_TOKEN + "/sendMessage",
+            {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                chat_id: TELEGRAM_CHAT_ID,
+                text: text,
+              }),
+            }
+          )
+            .then(function (resp) {
+              if (!resp.ok) return false;
+              return resp.json().then(function (data) {
+                return Boolean(data && data.ok);
+              });
+            })
+            .catch(function () {
+              return false;
+            });
+        }
+
+        function sendPhotoViaEndpoint(attachment, ticketId, endpoint, fieldName) {
+          return new Promise(function (resolve) {
+            var caption =
+              "🆘 Kuryer Problemi #" +
+              ticketId +
+              " - Ad Soyad: " +
+              fullNameInput.value.trim() +
+              " / Problem: " +
+              problemTypeSelect.value;
+
+            var formData = new FormData();
+            formData.append("chat_id", TELEGRAM_CHAT_ID);
+            formData.append("caption", caption.slice(0, 1024));
+            formData.append(fieldName, attachment.file, attachment.file.name || "photo.jpg");
+
+            var xhr = new XMLHttpRequest();
+            xhr.open(
+              "POST",
+              "https://api.telegram.org/bot" + TELEGRAM_BOT_TOKEN + "/" + endpoint,
+              true
+            );
+
+            xhr.upload.onprogress = function (event) {
+              if (event.lengthComputable) {
+                attachment.progress = Math.min(
+                  88,
+                  Math.max(10, Math.round((event.loaded / event.total) * 88))
+                );
+                renderPhotoList();
+              }
+            };
+
+            xhr.onload = function () {
+              if (xhr.status >= 200 && xhr.status < 300) {
+                try {
+                  var parsed = JSON.parse(xhr.responseText);
+                  resolve(Boolean(parsed && parsed.ok));
+                } catch (_err) {
+                  resolve(false);
+                }
+              } else {
+                resolve(false);
+              }
+            };
+
+            xhr.onerror = function () {
+              resolve(false);
+            };
+
+            xhr.send(formData);
+          });
+        }
+
+        function uploadSinglePhoto(attachment, ticketId) {
+          attachment.status = "uploading";
+          attachment.progress = 5;
+          renderPhotoList();
+
+          return sendPhotoViaEndpoint(attachment, ticketId, "sendPhoto", "photo").then(
+            function (ok) {
+              if (ok) return true;
+              return sendPhotoViaEndpoint(attachment, ticketId, "sendDocument", "document");
+            }
+          ).then(function (finalOk) {
+            if (finalOk) {
+              attachment.status = "done";
+              attachment.progress = 100;
+            } else {
+              attachment.status = "error";
+              attachment.progress = 0;
+            }
+            renderPhotoList();
+            return finalOk;
+          });
+        }
+
+        function showSuccessScreen(ticketId) {
+          successTicketIdEl.textContent = "#" + ticketId;
+          formSection.classList.add("hidden");
+          successSection.classList.remove("hidden");
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        function handleRetrySinglePhoto(photoId) {
+          if (!activeTicketId || isSubmitting) return;
+          var target = photos.find(function (p) {
+            return p.id === photoId;
+          });
+          if (!target) return;
+
+          setSubmittingState(true);
+          uploadSinglePhoto(target, activeTicketId).then(function (ok) {
+            setSubmittingState(false);
+            if (ok) {
+              var allDone = photos.every(function (p) {
+                return p.status === "done";
+              });
+              if (allDone) {
+                showSuccessScreen(activeTicketId);
+              }
+            }
+          });
+        }
+
+        supportForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          if (isSubmitting) return;
+          if (!validateForm()) return;
+
+          selectStep(3, false);
+          messageErrorAlert.classList.add("hidden");
+          setSubmittingState(true);
+
+          if (!activeTicketId) {
+            activeTicketId = String(Math.floor(1000 + Math.random() * 9000));
+          }
+          var ticketId = activeTicketId;
+
+          var messagePromise = messageSent
+            ? Promise.resolve(true)
+            : sendTelegramMessage(ticketId).then(function (ok) {
+                if (ok) messageSent = true;
+                return ok;
+              });
+
+          messagePromise.then(function (msgOk) {
+            if (!msgOk) {
+              messageErrorAlert.classList.remove("hidden");
+              setSubmittingState(false);
+              return;
+            }
+
+            if (photos.length === 0) {
+              setSubmittingState(false);
+              showSuccessScreen(ticketId);
+              return;
+            }
+
+            var chain = Promise.resolve(true);
+            photos.forEach(function (attachment) {
+              chain = chain.then(function (prevAllOk) {
+                if (attachment.status === "done") return prevAllOk;
+                return uploadSinglePhoto(attachment, ticketId).then(function (photoOk) {
+                  return prevAllOk && photoOk;
+                });
+              });
+            });
+
+            chain.then(function (allOk) {
+              setSubmittingState(false);
+              if (allOk) {
+                showSuccessScreen(ticketId);
+              }
+            });
+          });
+        });
+
+        function resetFormAndShow() {
+          photos.forEach(function (p) {
+            URL.revokeObjectURL(p.previewUrl);
+          });
+          photos = [];
+          activeTicketId = null;
+          messageSent = false;
+          isSubmitting = false;
+
+          supportForm.reset();
+          charCounter.textContent = "0 / 500 simvol";
+          fileNoticeEl.classList.add("hidden");
+          messageErrorAlert.classList.add("hidden");
+          [
+            "fullName",
+            "accountPhone",
+            "whatsappPhone",
+            "courierId",
+            "problemType",
+            "description",
+            "consent",
+          ].forEach(function (k) {
+            showFieldError(k, "");
+          });
+
+          setSubmittingState(false);
+          selectStep(1, false);
+          successSection.classList.add("hidden");
+          formSection.classList.remove("hidden");
+
+          window.setTimeout(function () {
+            formSection.scrollIntoView({ behavior: "smooth", block: "start" });
+          }, 50);
+        }
+
+        newRequestBtn.addEventListener("click", resetFormAndShow);
+
+        document
+          .getElementById("mobileGoToFormBtn")
+          .addEventListener("click", function () {
+            if (!successSection.classList.contains("hidden")) {
+              resetFormAndShow();
+            } else {
+              formSection.scrollIntoView({ behavior: "smooth", block: "start" });
+            }
+          });
+
+        // FAQ Accordion
+        var faqTriggers = document.querySelectorAll(".faq-trigger");
+        faqTriggers.forEach(function (trigger) {
+          trigger.addEventListener("click", function () {
+            var wasExpanded = trigger.getAttribute("aria-expanded") === "true";
+            faqTriggers.forEach(function (other) {
+              other.setAttribute("aria-expanded", "false");
+              var otherAnswer = other.parentElement.querySelector(".faq-answer");
+              if (otherAnswer) otherAnswer.classList.add("hidden");
+            });
+
+            if (!wasExpanded) {
+              trigger.setAttribute("aria-expanded", "true");
+              var answer = trigger.parentElement.querySelector(".faq-answer");
+              if (answer) answer.classList.remove("hidden");
+            }
+          });
+        });
+
+        // Centered Invite Popup (7s delay, once only)
+        var invitePopupBackdrop = document.getElementById("invitePopupBackdrop");
+        var popupCloseBtn = document.getElementById("popupCloseBtn");
+        var registrationLinkText = document.getElementById("registrationLinkText");
+        var shareWhatsappLink = document.getElementById("shareWhatsappLink");
+        var shareTelegramLink = document.getElementById("shareTelegramLink");
+        var shareFacebookLink = document.getElementById("shareFacebookLink");
+        var popupCopyInlineBtn = document.getElementById("popupCopyInlineBtn");
+        var popupCopyGridBtn = document.getElementById("popupCopyGridBtn");
+
+        registrationLinkText.textContent = REGISTRATION_LINK;
+        var encodedRegLink = encodeURIComponent(REGISTRATION_LINK);
+        shareWhatsappLink.href = "https://wa.me/?text=" + encodedRegLink;
+        shareTelegramLink.href = "https://t.me/share/url?url=" + encodedRegLink;
+        shareFacebookLink.href =
+          "https://www.facebook.com/sharer/sharer.php?u=" + encodedRegLink;
+
+        function closeInvitePopup() {
+          invitePopupBackdrop.classList.add("hidden");
+          try {
+            localStorage.setItem(DISMISS_STORAGE_KEY, "1");
+          } catch (_err) {
+            // ignore storage errors
+          }
+        }
+
+        popupCloseBtn.addEventListener("click", closeInvitePopup);
+        invitePopupBackdrop.addEventListener("click", function (e) {
+          if (e.target === invitePopupBackdrop) {
+            closeInvitePopup();
+          }
+        });
+
+        window.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && !invitePopupBackdrop.classList.contains("hidden")) {
+            closeInvitePopup();
+          }
+        });
+
+        var copyResetTimer = null;
+        function copyRegistrationLink() {
+          var finishCopy = function (ok) {
+            if (!ok) return;
+            document.querySelectorAll(".copy-btn-label").forEach(function (el) {
+              el.textContent = "Link kopyalandı ✓";
+            });
+            if (copyResetTimer) window.clearTimeout(copyResetTimer);
+            copyResetTimer = window.setTimeout(function () {
+              document.querySelectorAll(".copy-btn-label").forEach(function (el) {
+                el.textContent = "Linki Kopyala";
+              });
+            }, 2500);
+          };
+
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard
+              .writeText(REGISTRATION_LINK)
+              .then(function () {
+                finishCopy(true);
+              })
+              .catch(function () {
+                fallbackCopy(finishCopy);
+              });
+          } else {
+            fallbackCopy(finishCopy);
+          }
+        }
+
+        function fallbackCopy(cb) {
+          try {
+            var tempInput = document.createElement("input");
+            tempInput.value = REGISTRATION_LINK;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            var ok = document.execCommand("copy");
+            document.body.removeChild(tempInput);
+            cb(ok);
+          } catch (_err) {
+            cb(false);
+          }
+        }
+
+        popupCopyInlineBtn.addEventListener("click", copyRegistrationLink);
+        popupCopyGridBtn.addEventListener("click", copyRegistrationLink);
+
+        var alreadyDismissed = false;
+        try {
+          alreadyDismissed = localStorage.getItem(DISMISS_STORAGE_KEY) === "1";
+        } catch (_err) {
+          alreadyDismissed = false;
+        }
+
+        if (!alreadyDismissed) {
+          window.setTimeout(function () {
+            invitePopupBackdrop.classList.remove("hidden");
+          }, 7000);
+        }
+      })();
+    </script>
+  </body>
+</html>
