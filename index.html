@@ -284,7 +284,10 @@
       .popup-copy-inline:focus-visible,
       .btn-upload-zone:focus-visible,
       .btn-retry:focus-visible,
-      .btn-remove-photo:focus-visible {
+      .btn-remove-photo:focus-visible,
+      .mode-card:focus-visible,
+      .btn-media:focus-visible,
+      .btn-wa-urgent:focus-visible {
         outline: none;
         box-shadow: 0 0 0 3px rgba(0, 180, 230, 0.45);
       }
@@ -1859,6 +1862,697 @@
         }
       }
 
+      /* Top Dual Mode Choice Cards */
+      .mode-choice-grid {
+        margin: 1.25rem auto 0;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+
+      .mode-card {
+        position: relative;
+        display: flex;
+        align-items: center;
+        gap: 1.125rem;
+        width: 100%;
+        border-radius: var(--card-radius);
+        padding: 1.5rem;
+        text-align: left;
+        box-shadow: var(--card-shadow);
+        transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+      }
+
+      .mode-card:hover {
+        transform: translateY(-2px);
+      }
+
+      .mode-card-white {
+        border: 2px solid var(--border-subtle);
+        background-color: var(--bg-card);
+        color: var(--ink-navy);
+      }
+
+      .mode-card-white.is-selected {
+        border-color: var(--blue-primary);
+        box-shadow: 0 14px 32px -12px rgba(0, 180, 230, 0.28);
+      }
+
+      .mode-card-blue {
+        border: 2px solid transparent;
+        background: linear-gradient(135deg, var(--blue-primary) 0%, var(--blue-bright) 100%);
+        color: #ffffff;
+        box-shadow: 0 14px 30px -10px rgba(0, 180, 230, 0.5);
+      }
+
+      .mode-card-blue.is-selected {
+        border-color: #0a1931;
+        box-shadow: 0 16px 34px -10px rgba(0, 180, 230, 0.65);
+      }
+
+      html.dark .mode-card-blue.is-selected {
+        border-color: #ffffff;
+      }
+
+      .mode-card-icon {
+        display: flex;
+        height: 3.5rem;
+        width: 3.5rem;
+        flex-shrink: 0;
+        align-items: center;
+        justify-content: center;
+        border-radius: 18px;
+      }
+
+      .mode-card-white .mode-card-icon {
+        background-color: var(--blue-soft);
+        color: var(--blue-primary);
+      }
+
+      .mode-card-blue .mode-card-icon {
+        background-color: rgba(255, 255, 255, 0.2);
+        color: #ffffff;
+      }
+
+      .mode-card-body {
+        min-width: 0;
+        flex: 1;
+      }
+
+      .mode-card-title {
+        margin: 0;
+        font-family: var(--font-display);
+        font-size: 1.25rem;
+        font-weight: 800;
+        line-height: 1.2;
+      }
+
+      .mode-card-sub {
+        margin: 0.35rem 0 0;
+        font-size: 0.875rem;
+        line-height: 1.45;
+      }
+
+      .mode-card-white .mode-card-sub {
+        color: var(--ink-muted);
+      }
+
+      .mode-card-blue .mode-card-sub {
+        color: rgba(255, 255, 255, 0.92);
+        font-weight: 600;
+      }
+
+      .mode-card-arrow {
+        flex-shrink: 0;
+        opacity: 0.75;
+      }
+
+      /* İŞ SONU HESABATI Section */
+      .hesabat-section {
+        margin: 0 auto;
+        max-width: 52rem;
+        padding: 1.75rem 1rem 1rem;
+      }
+
+      .hesabat-head-card {
+        margin-bottom: 1.5rem;
+        border-radius: var(--card-radius);
+        border: 1px solid var(--border-subtle);
+        background-color: var(--bg-card);
+        padding: 1.75rem;
+        text-align: center;
+        box-shadow: var(--card-shadow);
+      }
+
+      .hesabat-title {
+        margin: 0;
+        font-family: var(--font-display);
+        font-size: 1.625rem;
+        font-weight: 800;
+        color: var(--ink-navy);
+      }
+
+      .hesabat-subtitle {
+        margin: 0.5rem auto 0;
+        max-width: 34rem;
+        font-size: 0.9375rem;
+        line-height: 1.55;
+        color: var(--ink-muted);
+      }
+
+      .limit-banner {
+        margin: 1.25rem auto 0;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 0.625rem;
+        border-radius: 16px;
+        border: 1.5px solid var(--blue-border);
+        background-color: var(--blue-soft);
+        padding: 0.875rem 1.25rem;
+        font-size: 0.9375rem;
+        font-weight: 700;
+        color: var(--blue-hover);
+      }
+
+      html.dark .limit-banner {
+        color: var(--blue-bright);
+      }
+
+      .limit-banner.is-warning {
+        border-color: rgba(245, 158, 11, 0.45);
+        background-color: rgba(245, 158, 11, 0.1);
+        color: var(--amber-text);
+      }
+
+      html.dark .limit-banner.is-warning {
+        color: #fbbf24;
+      }
+
+      .limit-banner.is-exhausted {
+        border-color: rgba(220, 38, 38, 0.35);
+        background-color: var(--red-bg);
+        color: var(--red-alert-text);
+      }
+
+      html.dark .limit-banner.is-exhausted {
+        background-color: rgba(220, 38, 38, 0.14);
+        color: #fca5a5;
+      }
+
+      .limit-blocked-box {
+        margin-bottom: 1.5rem;
+        border-radius: var(--card-radius);
+        border: 1.5px solid rgba(220, 38, 38, 0.35);
+        background-color: var(--red-bg);
+        padding: 1.5rem;
+        text-align: center;
+        color: var(--red-alert-text);
+      }
+
+      html.dark .limit-blocked-box {
+        background-color: rgba(220, 38, 38, 0.14);
+        color: #fecaca;
+      }
+
+      .limit-blocked-text {
+        margin: 0;
+        font-size: 0.9375rem;
+        font-weight: 600;
+        line-height: 1.55;
+      }
+
+      .btn-wa-urgent {
+        margin-top: 1rem;
+        display: inline-flex;
+        min-height: 3rem;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        border-radius: 14px;
+        background-color: var(--emerald);
+        padding: 0.75rem 1.35rem;
+        font-size: 0.9375rem;
+        font-weight: 700;
+        color: #ffffff;
+        box-shadow: 0 8px 18px -6px rgba(37, 211, 102, 0.5);
+        transition: background-color 150ms ease, transform 150ms ease;
+      }
+
+      .btn-wa-urgent:hover {
+        background-color: var(--emerald-hover);
+        transform: translateY(-1px);
+      }
+
+      .radio-cards-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+      }
+
+      .radio-card-label {
+        display: flex;
+        cursor: pointer;
+        align-items: center;
+        gap: 0.75rem;
+        border-radius: 16px;
+        border: 1.5px solid var(--border-subtle);
+        background-color: var(--bg-page);
+        padding: 0.95rem 1.125rem;
+        transition: border-color 150ms ease, background-color 150ms ease;
+      }
+
+      html.dark .radio-card-label {
+        background-color: #0f172a;
+      }
+
+      .radio-card-label:hover {
+        border-color: var(--blue-primary);
+      }
+
+      .radio-card-label:has(input:checked) {
+        border-color: var(--blue-primary);
+        background-color: var(--blue-soft);
+      }
+
+      .radio-card-input {
+        height: 1.15rem;
+        width: 1.15rem;
+        flex-shrink: 0;
+        accent-color: var(--blue-primary);
+        cursor: pointer;
+      }
+
+      .radio-card-text {
+        font-size: 0.9375rem;
+        font-weight: 600;
+        color: var(--ink-navy);
+      }
+
+      .media-actions-row {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+      }
+
+      .btn-media {
+        display: inline-flex;
+        min-height: 3rem;
+        width: 100%;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        border-radius: 14px;
+        border: 1.5px solid var(--blue-primary);
+        background-color: var(--bg-card);
+        padding: 0.75rem 1rem;
+        font-size: 0.875rem;
+        font-weight: 700;
+        color: var(--blue-hover);
+        transition: background-color 150ms ease, color 150ms ease;
+      }
+
+      html.dark .btn-media {
+        color: var(--blue-bright);
+      }
+
+      .btn-media:hover:not(:disabled) {
+        background-color: var(--blue-soft);
+      }
+
+      .btn-media-primary {
+        border-color: transparent;
+        background: linear-gradient(135deg, var(--blue-primary), var(--blue-bright));
+        color: #ffffff !important;
+        box-shadow: 0 6px 16px -6px rgba(0, 180, 230, 0.5);
+      }
+
+      .btn-media-primary:hover:not(:disabled) {
+        filter: brightness(1.04);
+      }
+
+      .btn-media:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+      }
+
+      .media-preview-box {
+        border-radius: 18px;
+        border: 1px solid var(--border-subtle);
+        background-color: var(--bg-page);
+        padding: 1rem;
+      }
+
+      html.dark .media-preview-box {
+        background-color: #0f172a;
+      }
+
+      .media-preview-img {
+        display: block;
+        width: 100%;
+        max-height: 18rem;
+        border-radius: 12px;
+        object-fit: contain;
+        background-color: rgba(10, 25, 49, 0.04);
+      }
+
+      .media-preview-video {
+        display: block;
+        width: 100%;
+        max-height: 20rem;
+        border-radius: 12px;
+        background-color: #0a1931;
+      }
+
+      .media-preview-footer {
+        margin-top: 0.75rem;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.625rem;
+      }
+
+      .media-file-meta {
+        min-width: 0;
+        flex: 1;
+        font-size: 0.8125rem;
+        font-weight: 600;
+        color: var(--ink-muted);
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+
+      .btn-danger-outline {
+        display: inline-flex;
+        min-height: 2.35rem;
+        align-items: center;
+        gap: 0.375rem;
+        border-radius: 10px;
+        border: 1px solid rgba(220, 38, 38, 0.35);
+        background-color: transparent;
+        padding: 0.4rem 0.85rem;
+        font-size: 0.8125rem;
+        font-weight: 700;
+        color: var(--red-text);
+        transition: background-color 150ms ease;
+      }
+
+      .btn-danger-outline:hover:not(:disabled) {
+        background-color: var(--red-bg);
+      }
+
+      .video-rule-box {
+        border-radius: 14px;
+        border: 1px solid var(--blue-border);
+        background-color: var(--blue-soft);
+        padding: 0.875rem 1rem;
+        font-size: 0.875rem;
+        line-height: 1.55;
+        color: var(--ink-navy);
+      }
+
+      .video-timer-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+        border-radius: 12px;
+        border: 1px solid var(--border-subtle);
+        background-color: var(--bg-page);
+        padding: 0.65rem 1rem;
+        font-size: 0.875rem;
+        font-weight: 700;
+        color: var(--ink-navy);
+      }
+
+      html.dark .video-timer-bar {
+        background-color: #0f172a;
+      }
+
+      .video-rec-controls {
+        margin-top: 0.75rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.625rem;
+      }
+
+      .btn-rec-stop {
+        display: inline-flex;
+        min-height: 2.75rem;
+        flex: 1;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        border: none;
+        border-radius: 12px;
+        background-color: var(--red-text);
+        padding: 0.65rem 1rem;
+        font-size: 0.875rem;
+        font-weight: 700;
+        color: #ffffff;
+      }
+
+      .report-progress-box {
+        border-radius: 16px;
+        border: 1px solid var(--blue-border);
+        background-color: var(--bg-card);
+        padding: 1rem 1.25rem;
+      }
+
+      .report-progress-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.5rem;
+        font-size: 0.875rem;
+        font-weight: 700;
+        color: var(--blue-hover);
+      }
+
+      html.dark .report-progress-top {
+        color: var(--blue-bright);
+      }
+
+      .report-progress-track {
+        margin-top: 0.625rem;
+        height: 0.625rem;
+        width: 100%;
+        overflow: hidden;
+        border-radius: 9999px;
+        background-color: var(--border-subtle);
+      }
+
+      .report-progress-fill {
+        height: 100%;
+        width: 0%;
+        border-radius: 9999px;
+        background: linear-gradient(90deg, var(--blue-primary), var(--blue-bright));
+        transition: width 180ms ease;
+      }
+
+      .report-error-box {
+        border-radius: 18px;
+        border: 1.5px solid rgba(220, 38, 38, 0.35);
+        background-color: var(--red-bg);
+        padding: 1.25rem;
+        text-align: center;
+        color: var(--red-alert-text);
+      }
+
+      html.dark .report-error-box {
+        background-color: rgba(220, 38, 38, 0.14);
+        color: #fecaca;
+      }
+
+      .report-error-box p {
+        margin: 0;
+        font-size: 0.9375rem;
+        font-weight: 700;
+      }
+
+      @media (min-width: 640px) {
+        .mode-choice-grid {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 1.25rem;
+        }
+        .radio-cards-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .media-actions-row {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .hesabat-section {
+          padding: 2rem 1.5rem 1rem;
+        }
+        .hesabat-head-card {
+          padding: 2.25rem;
+        }
+        .hesabat-title {
+          font-size: 1.875rem;
+        }
+      }
+
+      /* Sample Video Section & Centered Modal */
+      .sample-video-bar {
+        margin-bottom: 1.5rem;
+        text-align: center;
+      }
+
+      .btn-sample-video {
+        display: inline-flex;
+        min-height: 3.25rem;
+        width: 100%;
+        align-items: center;
+        justify-content: center;
+        gap: 0.625rem;
+        border: none;
+        border-radius: 18px;
+        background: linear-gradient(135deg, var(--blue-primary), var(--blue-bright));
+        padding: 0.875rem 1.35rem;
+        font-size: 0.9375rem;
+        font-weight: 700;
+        color: #ffffff;
+        box-shadow: 0 10px 24px -8px rgba(0, 180, 230, 0.55);
+        transition: filter 150ms ease, transform 150ms ease;
+      }
+
+      .btn-sample-video:hover {
+        filter: brightness(1.04);
+        transform: translateY(-1px);
+      }
+
+      .btn-sample-video:focus-visible {
+        outline: none;
+        box-shadow: 0 0 0 3px rgba(0, 180, 230, 0.45);
+      }
+
+      .sample-modal-dialog {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        max-width: 32rem;
+        max-height: calc(100vh - 2rem);
+        overflow: hidden;
+        border-radius: var(--card-radius);
+        border: 1.5px solid var(--blue-border);
+        background-color: var(--bg-card);
+        color: var(--ink-navy);
+        box-shadow: 0 25px 50px -12px rgba(10, 25, 49, 0.28);
+      }
+
+      .sample-modal-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+        flex-shrink: 0;
+        border-bottom: 1px solid var(--border-subtle);
+        padding: 1rem 1.25rem;
+        background-color: var(--bg-card);
+      }
+
+      .sample-modal-title {
+        margin: 0;
+        font-family: var(--font-display);
+        font-size: 1.125rem;
+        font-weight: 800;
+        color: var(--ink-navy);
+      }
+
+      .sample-modal-body {
+        flex: 1;
+        overflow-y: auto;
+        padding: 1.125rem 1.25rem;
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .sample-video-stage {
+        position: relative;
+        overflow: hidden;
+        border-radius: 16px;
+        border: 1px solid var(--border-subtle);
+        background-color: #0a1931;
+      }
+
+      .sample-video-player {
+        display: block;
+        width: 100%;
+        max-height: 48vh;
+        margin: 0 auto;
+        background-color: #0a1931;
+      }
+
+      .sample-video-empty {
+        display: flex;
+        min-height: 12rem;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem 1.25rem;
+        text-align: center;
+        font-size: 0.9375rem;
+        font-weight: 700;
+        color: #ffffff;
+      }
+
+      .sample-censor-note {
+        margin: 0;
+        border-radius: 12px;
+        border: 1px solid var(--blue-border);
+        background-color: var(--blue-soft);
+        padding: 0.75rem 1rem;
+        font-size: 0.8125rem;
+        font-weight: 600;
+        line-height: 1.5;
+        color: var(--ink-navy);
+      }
+
+      .sample-steps-box {
+        border-radius: 16px;
+        border: 1px solid var(--border-subtle);
+        background-color: var(--bg-page);
+        padding: 1rem 1.125rem;
+      }
+
+      html.dark .sample-steps-box {
+        background-color: #0f172a;
+      }
+
+      .sample-steps-title {
+        margin: 0 0 0.625rem;
+        font-size: 0.875rem;
+        font-weight: 700;
+        color: var(--ink-navy);
+      }
+
+      .sample-steps-list {
+        margin: 0;
+        padding-left: 1.25rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.375rem;
+        font-size: 0.875rem;
+        line-height: 1.5;
+        color: var(--ink-muted);
+      }
+
+      .sample-steps-hint {
+        margin: 0.75rem 0 0;
+        font-size: 0.8125rem;
+        font-weight: 700;
+        color: var(--blue-hover);
+      }
+
+      html.dark .sample-steps-hint {
+        color: var(--blue-bright);
+      }
+
+      .sample-modal-footer {
+        flex-shrink: 0;
+        border-top: 1px solid var(--border-subtle);
+        padding: 0.875rem 1.25rem;
+        background-color: var(--bg-card);
+      }
+
+      .btn-sample-close-wide {
+        display: flex;
+        width: 100%;
+        min-height: 2.75rem;
+        align-items: center;
+        justify-content: center;
+        border: none;
+        border-radius: 12px;
+        background: linear-gradient(135deg, var(--blue-primary), var(--blue-bright));
+        font-size: 0.9375rem;
+        font-weight: 700;
+        color: #ffffff;
+      }
+
       @media (prefers-reduced-motion: reduce) {
         .floating-wa-pulse {
           animation: none !important;
@@ -1962,7 +2656,8 @@
         </a>
 
         <nav aria-label="Əsas naviqasiya" class="header-nav">
-          <a href="#muraciet">Müraciət</a>
+          <a href="#muraciet" id="navMuracietLink">Müraciət</a>
+          <a href="#hesabatSection" id="navHesabatLink">Hesabat</a>
           <a href="#suallar">Suallar</a>
           <a href="#elaqe">Əlaqə</a>
         </nav>
@@ -2136,6 +2831,92 @@
             </div>
           </div>
           </div>
+        </div>
+
+        <!-- 2 BÖYÜK SEÇİM KARTI -->
+        <div class="mode-choice-grid" role="group" aria-label="Xidmət seçimi">
+          <button
+            type="button"
+            id="chooseProblemBtn"
+            aria-pressed="true"
+            class="mode-card mode-card-white is-selected"
+          >
+            <span class="mode-card-icon">
+              <svg
+                aria-hidden="true"
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" />
+              </svg>
+            </span>
+            <span class="mode-card-body">
+              <span class="mode-card-title" style="display: block;">KURYER PROBLEMİ</span>
+              <span class="mode-card-sub" style="display: block;">Hesab, tətbiq və ya sifarişlə bağlı rəsmi müraciət</span>
+            </span>
+            <svg
+              aria-hidden="true"
+              class="mode-card-arrow"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            id="chooseReportBtn"
+            aria-pressed="false"
+            class="mode-card mode-card-blue"
+          >
+            <span class="mode-card-icon">
+              <svg
+                aria-hidden="true"
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M3 3v18h18" />
+                <path d="m19 9-5 5-4-4-3 3" />
+              </svg>
+            </span>
+            <span class="mode-card-body">
+              <span class="mode-card-title" style="display: block;">İŞ SONU HESABATI</span>
+              <span class="mode-card-sub" style="display: block;">İşi bitirdim, qazancımı göndər</span>
+            </span>
+            <svg
+              aria-hidden="true"
+              class="mode-card-arrow"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </button>
         </div>
 
         <div class="trust-grid">
@@ -2612,6 +3393,587 @@
         </div>
       </section>
 
+      <!-- İŞ SONU HESABATI SECTION -->
+      <section id="hesabatSection" class="hesabat-section hidden" aria-labelledby="hesabatTitleHeading">
+        <div class="hesabat-head-card">
+          <h2 id="hesabatTitleHeading" class="hesabat-title">İŞ SONU HESABATI</h2>
+          <p class="hesabat-subtitle">
+            İşi bitirdikdən sonra, gecə 00:00 - 02:00 arası göndərin. Həftədə 2 dəfə göndərə bilərsiniz.
+          </p>
+
+          <div id="reportLimitBanner" class="limit-banner font-mono-num" role="status">
+            <svg
+              aria-hidden="true"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="12 6 12 12 16 14" />
+            </svg>
+            <span id="reportLimitText">Limitiniz: 2 / 2</span>
+          </div>
+        </div>
+
+        <div id="reportLimitBlockedBox" class="limit-blocked-box hidden" role="alert">
+          <p id="reportLimitBlockedText" class="limit-blocked-text"></p>
+          <a
+            href="https://wa.me/994998007565"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-wa-urgent"
+          >
+            <svg
+              aria-hidden="true"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+            </svg>
+            <span>Təcili Müraciət - WhatsApp-a Yaz</span>
+          </a>
+        </div>
+
+        <div class="sample-video-bar">
+          <button type="button" id="openSampleVideoBtn" class="btn-sample-video">
+            <span>▶️ Nümunə Videoya Bax - 10 saniyə, əvvəlcə buna bax</span>
+          </button>
+        </div>
+
+        <form id="hesabatForm" novalidate class="support-form">
+          <!-- KART 1: Şəxsi və Ödəniş Məlumatları -->
+          <div class="form-card">
+            <div class="card-header">
+              <span class="card-step-num font-mono-num">1</span>
+              <span class="card-icon-badge">
+                <svg
+                  aria-hidden="true"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                  <circle cx="12" cy="7" r="4" />
+                </svg>
+              </span>
+              <h3 class="card-title">Məlumatınız və Ödəniş Hesabı</h3>
+            </div>
+
+            <div class="fields-stack">
+              <div>
+                <label for="reportFullName" class="field-label">
+                  Ad Soyad <span class="required-star">*</span>
+                </label>
+                <input
+                  id="reportFullName"
+                  name="reportFullName"
+                  type="text"
+                  required
+                  placeholder="Adınızı və soyadınızı yazın"
+                  class="field-input"
+                />
+                <p id="err-reportFullName" class="field-error hidden" role="alert"></p>
+              </div>
+
+              <div>
+                <label for="reportCourierId" class="field-label">
+                  Kuryer ID nömrəsi <span class="required-star">*</span>
+                </label>
+                <input
+                  id="reportCourierId"
+                  name="reportCourierId"
+                  type="text"
+                  required
+                  placeholder="ID nömrənizi yazın"
+                  class="field-input"
+                />
+                <p id="err-reportCourierId" class="field-error hidden" role="alert"></p>
+              </div>
+
+              <div>
+                <label for="reportDate" class="field-label">
+                  Hansı günün hesabatıdır? <span class="required-star">*</span>
+                </label>
+                <input
+                  id="reportDate"
+                  name="reportDate"
+                  type="date"
+                  required
+                  class="field-input font-mono-num"
+                />
+                <p id="err-reportDate" class="field-error hidden" role="alert"></p>
+              </div>
+
+              <div>
+                <label for="reportM10" class="field-label">
+                  M10 pul kisəsi nömrəsi <span class="required-star">*</span>
+                </label>
+                <input
+                  id="reportM10"
+                  name="reportM10"
+                  type="text"
+                  required
+                  placeholder="M10 nömrənizi yazın"
+                  class="field-input"
+                />
+                <p id="err-reportM10" class="field-error hidden" role="alert"></p>
+              </div>
+
+              <div>
+                <span class="field-label">
+                  Bank seçimi <span class="required-star">*</span>
+                </span>
+                <div class="radio-cards-grid">
+                  <label class="radio-card-label">
+                    <input
+                      type="radio"
+                      name="reportBank"
+                      value="ABB Beynəlxalq"
+                      class="radio-card-input"
+                    />
+                    <span class="radio-card-text">ABB Beynəlxalq</span>
+                  </label>
+                  <label class="radio-card-label">
+                    <input
+                      type="radio"
+                      name="reportBank"
+                      value="Kapital Bank"
+                      class="radio-card-input"
+                    />
+                    <span class="radio-card-text">Kapital Bank</span>
+                  </label>
+                </div>
+                <p id="err-reportBank" class="field-error hidden" role="alert"></p>
+              </div>
+
+              <div>
+                <label for="reportCardNumber" class="field-label">
+                  Bank kartı nömrəsi (istəyə bağlı)
+                </label>
+                <input
+                  id="reportCardNumber"
+                  name="reportCardNumber"
+                  type="text"
+                  placeholder="İstəsəniz kart nömrənizi yazın"
+                  class="field-input font-mono-num"
+                />
+                <p class="field-help">
+                  Qazancınız bu hesaba göndəriləcək. Nömrəni düzgün yazdığınızdan əmin olun.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- KART 2: Qazanc Şəkli və Qısa Video -->
+          <div class="form-card">
+            <div class="card-header">
+              <span class="card-step-num font-mono-num">2</span>
+              <span class="card-icon-badge">
+                <svg
+                  aria-hidden="true"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m22 8-6 4 6 4V8Z" />
+                  <rect width="14" height="12" x="2" y="6" rx="2" ry="2" />
+                </svg>
+              </span>
+              <h3 class="card-title">Qazanc Ekranı və Qısa Video</h3>
+            </div>
+
+            <div class="fields-stack">
+              <!-- Qazanc ekranının şəkli -->
+              <div>
+                <span class="field-label">
+                  Qazanc ekranının şəkli <span class="required-star">*</span>
+                </span>
+                <input
+                  id="reportPhotoCameraInput"
+                  type="file"
+                  accept="image/*"
+                  capture="environment"
+                  class="sr-only"
+                />
+                <input
+                  id="reportPhotoFileInput"
+                  type="file"
+                  accept="image/*"
+                  class="sr-only"
+                />
+
+                <div class="media-actions-row">
+                  <button type="button" id="reportPhotoCameraBtn" class="btn-media">
+                    <svg
+                      aria-hidden="true"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" />
+                      <circle cx="12" cy="13" r="3" />
+                    </svg>
+                    <span>Kameradan Çək</span>
+                  </button>
+
+                  <button type="button" id="reportPhotoFileBtn" class="btn-media btn-media-primary">
+                    <svg
+                      aria-hidden="true"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                      <polyline points="17 8 12 3 7 8" />
+                      <line x1="12" x2="12" y1="3" y2="15" />
+                    </svg>
+                    <span>Cihazdan Yüklə</span>
+                  </button>
+                </div>
+
+                <p class="field-help">
+                  Wolt tətbiqindəki qazanc ekranının skrinşotunu əlavə edin.
+                </p>
+
+                <div id="reportPhotoPreviewBox" class="media-preview-box hidden" style="margin-top: 0.75rem;">
+                  <img id="reportPhotoPreviewImg" src="" alt="Qazanc ekranı şəkli" class="media-preview-img" />
+                  <div class="media-preview-footer">
+                    <span id="reportPhotoMeta" class="media-file-meta"></span>
+                    <button type="button" id="reportPhotoRemoveBtn" class="btn-danger-outline">
+                      <span>Sil və Yenidən Yüklə</span>
+                    </button>
+                  </div>
+                </div>
+
+                <p id="err-reportPhoto" class="field-error hidden" role="alert"></p>
+              </div>
+
+              <!-- Qısa video (10-30 saniyə) -->
+              <div>
+                <span class="field-label">
+                  Qısa video (10 - 30 saniyə) <span class="required-star">*</span>
+                </span>
+
+                <div class="video-rule-box">
+                  <strong>Video qaydası:</strong> Videoda deyin:
+                  "Mən bu gün işimi bitirdim, qazancım budur." Telefonunda qazanc ekranını göstərin.
+                </div>
+
+                <div class="video-timer-bar" style="margin-top: 0.75rem;">
+                  <span>Video vaxtı (10 - 30 san)</span>
+                  <span id="reportVideoTimerDisplay" class="font-mono-num">00:00 / 00:30</span>
+                </div>
+
+                <input
+                  id="reportVideoCameraInput"
+                  type="file"
+                  accept="video/*"
+                  capture="environment"
+                  class="sr-only"
+                />
+                <input
+                  id="reportVideoFileInput"
+                  type="file"
+                  accept="video/*"
+                  class="sr-only"
+                />
+
+                <div class="media-actions-row" style="margin-top: 0.75rem;">
+                  <button type="button" id="reportVideoRecordBtn" class="btn-media">
+                    <svg
+                      aria-hidden="true"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <circle cx="12" cy="12" r="10" />
+                      <circle cx="12" cy="12" r="4" fill="currentColor" />
+                    </svg>
+                    <span>Videonu İndi Çək</span>
+                  </button>
+
+                  <button type="button" id="reportVideoFileBtn" class="btn-media btn-media-primary">
+                    <svg
+                      aria-hidden="true"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="m22 8-6 4 6 4V8Z" />
+                      <rect width="14" height="12" x="2" y="6" rx="2" ry="2" />
+                    </svg>
+                    <span>Hazır Videonu Yüklə</span>
+                  </button>
+                </div>
+
+                <!-- Live Camera Recorder Panel -->
+                <div id="reportVideoRecorderBox" class="media-preview-box hidden" style="margin-top: 0.75rem;">
+                  <video
+                    id="reportVideoLiveEl"
+                    autoplay
+                    muted
+                    playsinline
+                    class="media-preview-video"
+                  ></video>
+                  <div class="video-rec-controls">
+                    <button type="button" id="reportRecStartBtn" class="btn-media btn-media-primary">
+                      <span>Çəkilişi Başlat</span>
+                    </button>
+                    <button type="button" id="reportRecStopBtn" class="btn-rec-stop hidden">
+                      <span>Dayandır</span>
+                    </button>
+                    <button type="button" id="reportRecCancelBtn" class="btn-danger-outline">
+                      <span>Bağla</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Selected / Recorded Video Preview -->
+                <div id="reportVideoPreviewBox" class="media-preview-box hidden" style="margin-top: 0.75rem;">
+                  <video
+                    id="reportVideoPreviewEl"
+                    controls
+                    playsinline
+                    class="media-preview-video"
+                  ></video>
+                  <div class="media-preview-footer">
+                    <span id="reportVideoMeta" class="media-file-meta"></span>
+                    <button type="button" id="reportVideoRemoveBtn" class="btn-danger-outline">
+                      <span>Sil və Yenidən Çək</span>
+                    </button>
+                  </div>
+                </div>
+
+                <p id="err-reportVideo" class="field-error hidden" role="alert"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- KART 3: Hesabat Növü -->
+          <div class="form-card">
+            <div class="card-header">
+              <span class="card-step-num font-mono-num">3</span>
+              <span class="card-icon-badge">
+                <svg
+                  aria-hidden="true"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                </svg>
+              </span>
+              <h3 class="card-title">Hesabat Növü</h3>
+            </div>
+
+            <div class="fields-stack">
+              <div>
+                <span class="field-label">
+                  Ödəniş vaxtını seçin <span class="required-star">*</span>
+                </span>
+                <div class="radio-cards-grid">
+                  <label class="radio-card-label">
+                    <input
+                      type="radio"
+                      name="reportUrgency"
+                      value="Adi Hesabat"
+                      class="radio-card-input"
+                    />
+                    <span class="radio-card-text">Adi Hesabat - növbəti ödəniş günündə</span>
+                  </label>
+                  <label class="radio-card-label">
+                    <input
+                      type="radio"
+                      name="reportUrgency"
+                      value="Təcili Lazımdır"
+                      class="radio-card-input"
+                    />
+                    <span class="radio-card-text">Təcili Lazımdır - bu gecə lazımdır</span>
+                  </label>
+                </div>
+                <p id="err-reportUrgency" class="field-error hidden" role="alert"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Rəsmi Məxfilik Qeydi -->
+          <div class="privacy-box">
+            <svg
+              aria-hidden="true"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#00B4E6"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              style="flex-shrink: 0; margin-top: 2px;"
+            >
+              <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
+              <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+            </svg>
+            <p class="privacy-text">
+              Məlumatlarınız yalnız hesabatınıza baxmaq üçün istifadə olunur, üçüncü şəxslərlə paylaşılmır. Şifrənizi heç vaxt yazmayın.
+            </p>
+          </div>
+
+          <!-- Göndərmə Progress -->
+          <div id="reportProgressBox" class="report-progress-box hidden" role="status">
+            <div class="report-progress-top">
+              <span id="reportProgressText">Göndərilir...</span>
+              <span id="reportProgressPct" class="font-mono-num">0%</span>
+            </div>
+            <div class="report-progress-track">
+              <div id="reportProgressFill" class="report-progress-fill"></div>
+            </div>
+          </div>
+
+          <!-- Xəta Qutusu -->
+          <div id="reportErrorBox" class="report-error-box hidden" role="alert">
+            <p>Xəta oldu, WhatsApp-la yazın</p>
+            <a
+              href="https://wa.me/994998007565"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-wa-urgent"
+            >
+              <svg
+                aria-hidden="true"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+              </svg>
+              <span>WhatsApp-a Yaz</span>
+            </a>
+          </div>
+
+          <div style="padding-top: 0.25rem;">
+            <button type="submit" id="reportSubmitBtn" class="btn-submit">
+              <svg
+                id="reportSendIcon"
+                aria-hidden="true"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
+                <path d="m21.854 2.147-10.94 10.939" />
+              </svg>
+              <svg
+                id="reportSpinnerIcon"
+                class="spin hidden"
+                aria-hidden="true"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M21 12a9 9 0 1 1-6.219-8.56" />
+              </svg>
+              <span id="reportSubmitBtnText">Hesabatı Göndər</span>
+            </button>
+          </div>
+        </form>
+
+        <!-- İŞ SONU HESABATI UĞUR KARTI -->
+        <div id="reportSuccessCard" class="success-card hidden" role="status" aria-live="polite">
+          <div class="success-icon-circle">
+            <svg
+              aria-hidden="true"
+              width="42"
+              height="42"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="10" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+          </div>
+
+          <h2 id="reportSuccessTitle" class="success-title">✅ Hesabatınız Qəbul Olundu!</h2>
+
+          <div class="ticket-box">
+            <p id="reportSuccessLimitText" class="ticket-id-large" style="font-size: 1.5rem;">
+              Limitiniz: 1 / 2 qaldı.
+            </p>
+            <p class="ticket-save-note">Yoxlanıldıqdan sonra qazancınız göndəriləcək.</p>
+          </div>
+
+          <div class="success-actions">
+            <button type="button" id="newReportBtn" class="btn-primary">
+              <span>Yeni Hesabat Göndər</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
       <!-- FAQ & CONTACT -->
       <div class="faq-contact-wrap">
         <section id="suallar" aria-labelledby="faq-heading">
@@ -2948,10 +4310,91 @@
       </div>
     </div>
 
+    <!-- Centered Sample Video Modal -->
+    <div
+      id="sampleVideoModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="sample-video-title"
+      class="popup-backdrop hidden"
+    >
+      <div class="sample-modal-dialog">
+        <div class="sample-modal-header">
+          <h2 id="sample-video-title" class="sample-modal-title">Nümunə Video (10 - 15 san)</h2>
+          <button
+            type="button"
+            id="closeSampleVideoTopBtn"
+            aria-label="Bağla"
+            class="popup-close-btn"
+            style="position: static;"
+          >
+            <svg
+              aria-hidden="true"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="sample-modal-body">
+          <div class="sample-video-stage">
+            <video
+              id="sampleVideoPlayer"
+              controls
+              playsinline
+              preload="metadata"
+              class="sample-video-player"
+              src="./assets/aistudio/numune_video.mp4"
+            ></video>
+            <div id="sampleVideoFallback" class="sample-video-empty hidden">
+              Nümunə video buraya yüklənəcək
+            </div>
+          </div>
+
+          <p class="sample-censor-note">
+            Nümunədəki Ad Soyad və ID gizlədilib. Siz öz videonuzda öz məlumatlarınızı göstərin.
+          </p>
+
+          <div class="sample-steps-box">
+            <p class="sample-steps-title">Video belə çəkilməlidir (10 - 15 saniyə):</p>
+            <ol class="sample-steps-list">
+              <li>Solda yuxarıda 3 xətə basın</li>
+              <li>"Maliyyə" bölməsinə girin</li>
+              <li>"Ümumi qazanc"a basın</li>
+              <li>Həmin günün üstünə basın, qazancınız görünsün</li>
+              <li>Ekran qeydini dayandırıb göndərin</li>
+            </ol>
+            <p class="sample-steps-hint">
+              Danışmaq lazım deyil, sadəcə ekranı göstərin.
+            </p>
+          </div>
+        </div>
+
+        <div class="sample-modal-footer">
+          <button type="button" id="closeSampleVideoBottomBtn" class="btn-sample-close-wide">
+            Bağla və Formaya Qayıt
+          </button>
+        </div>
+      </div>
+    </div>
+
     <script>
       (function () {
-        var TELEGRAM_BOT_TOKEN = "9214895812:AAHfg7ndXyh-eaBx-3UP6X_HJfhLKd6eazw";
-        var TELEGRAM_CHAT_ID = "9164110718";
+        const PROBLEM_BOT_TOKEN = "9214895812:AAHfg7ndXyh-eaBx-3UP6X_HJfhLKd6eazw";
+        const PROBLEM_CHAT_ID = "9164110718";
+
+        const EARNINGS_BOT_TOKEN = "9179455684:AAEIkYPJMn8BgXFFWrJkOn5N5W9A--07SmI";
+        const EARNINGS_CHAT_ID = "9164110718";
+
         var REGISTRATION_LINK = "QEYDİYYAT_LİNKİNİ_BURAYA_YAPIŞDIR";
         var DISMISS_STORAGE_KEY = "flashly_invite_popup_dismissed";
 
@@ -3457,12 +4900,12 @@
           ].join("\n");
 
           return fetch(
-            "https://api.telegram.org/bot" + TELEGRAM_BOT_TOKEN + "/sendMessage",
+            "https://api.telegram.org/bot" + PROBLEM_BOT_TOKEN + "/sendMessage",
             {
               method: "POST",
               headers: { "Content-Type": "application/json" },
               body: JSON.stringify({
-                chat_id: TELEGRAM_CHAT_ID,
+                chat_id: PROBLEM_CHAT_ID,
                 text: text,
               }),
             }
@@ -3489,14 +4932,14 @@
               problemTypeSelect.value;
 
             var formData = new FormData();
-            formData.append("chat_id", TELEGRAM_CHAT_ID);
+            formData.append("chat_id", PROBLEM_CHAT_ID);
             formData.append("caption", caption.slice(0, 1024));
             formData.append(fieldName, attachment.file, attachment.file.name || "photo.jpg");
 
             var xhr = new XMLHttpRequest();
             xhr.open(
               "POST",
-              "https://api.telegram.org/bot" + TELEGRAM_BOT_TOKEN + "/" + endpoint,
+              "https://api.telegram.org/bot" + PROBLEM_BOT_TOKEN + "/" + endpoint,
               true
             );
 
@@ -3673,6 +5116,7 @@
         newRequestBtn.addEventListener("click", resetFormAndShow);
 
         function scrollToFormOrReset() {
+          setActiveMode("problem", false);
           if (!successSection.classList.contains("hidden")) {
             resetFormAndShow();
           } else {
@@ -3682,6 +5126,961 @@
 
         document.getElementById("heroGoToFormBtn").addEventListener("click", scrollToFormOrReset);
         document.getElementById("mobileGoToFormBtn").addEventListener("click", scrollToFormOrReset);
+
+        // ============================================================
+        // MODE SWITCHER (KURYER PROBLEMİ vs İŞ SONU HESABATI)
+        // ============================================================
+        var chooseProblemBtn = document.getElementById("chooseProblemBtn");
+        var chooseReportBtn = document.getElementById("chooseReportBtn");
+        var hesabatSection = document.getElementById("hesabatSection");
+        var navMuracietLink = document.getElementById("navMuracietLink");
+        var navHesabatLink = document.getElementById("navHesabatLink");
+        var activeMode = "problem";
+
+        function setActiveMode(mode, shouldScroll) {
+          activeMode = mode;
+          if (mode === "report") {
+            chooseProblemBtn.classList.remove("is-selected");
+            chooseProblemBtn.setAttribute("aria-pressed", "false");
+            chooseReportBtn.classList.add("is-selected");
+            chooseReportBtn.setAttribute("aria-pressed", "true");
+
+            formSection.classList.add("hidden");
+            successSection.classList.add("hidden");
+            hesabatSection.classList.remove("hidden");
+            refreshReportLimitUI();
+            if (shouldScroll) {
+              hesabatSection.scrollIntoView({ behavior: "smooth", block: "start" });
+            }
+          } else {
+            chooseReportBtn.classList.remove("is-selected");
+            chooseReportBtn.setAttribute("aria-pressed", "false");
+            chooseProblemBtn.classList.add("is-selected");
+            chooseProblemBtn.setAttribute("aria-pressed", "true");
+
+            hesabatSection.classList.add("hidden");
+            if (activeTicketId && messageSent) {
+              successSection.classList.remove("hidden");
+            } else {
+              formSection.classList.remove("hidden");
+            }
+            if (shouldScroll) {
+              var scrollTarget = successSection.classList.contains("hidden")
+                ? formSection
+                : successSection;
+              scrollTarget.scrollIntoView({ behavior: "smooth", block: "start" });
+            }
+          }
+        }
+
+        chooseProblemBtn.addEventListener("click", function () {
+          setActiveMode("problem", true);
+        });
+
+        chooseReportBtn.addEventListener("click", function () {
+          setActiveMode("report", true);
+        });
+
+        if (navMuracietLink) {
+          navMuracietLink.addEventListener("click", function (e) {
+            e.preventDefault();
+            setActiveMode("problem", true);
+          });
+        }
+
+        if (navHesabatLink) {
+          navHesabatLink.addEventListener("click", function (e) {
+            e.preventDefault();
+            setActiveMode("report", true);
+          });
+        }
+
+        // ============================================================
+        // İŞ SONU HESABATI — LİMİT SİSTEMİ + MEDIA + TELEGRAM
+        // ============================================================
+        var REPORT_LIMIT_STORAGE_KEY = "flashly_hesabat_limits_v1";
+        var REPORT_MAX_PER_WEEK = 2;
+        var SEVEN_DAYS_MS = 7 * 24 * 60 * 60 * 1000;
+
+        var hesabatForm = document.getElementById("hesabatForm");
+        var reportFullNameInput = document.getElementById("reportFullName");
+        var reportCourierIdInput = document.getElementById("reportCourierId");
+        var reportDateInput = document.getElementById("reportDate");
+        var reportM10Input = document.getElementById("reportM10");
+        var reportCardNumberInput = document.getElementById("reportCardNumber");
+
+        var reportLimitBanner = document.getElementById("reportLimitBanner");
+        var reportLimitText = document.getElementById("reportLimitText");
+        var reportLimitBlockedBox = document.getElementById("reportLimitBlockedBox");
+        var reportLimitBlockedText = document.getElementById("reportLimitBlockedText");
+
+        var reportPhotoCameraInput = document.getElementById("reportPhotoCameraInput");
+        var reportPhotoFileInput = document.getElementById("reportPhotoFileInput");
+        var reportPhotoCameraBtn = document.getElementById("reportPhotoCameraBtn");
+        var reportPhotoFileBtn = document.getElementById("reportPhotoFileBtn");
+        var reportPhotoPreviewBox = document.getElementById("reportPhotoPreviewBox");
+        var reportPhotoPreviewImg = document.getElementById("reportPhotoPreviewImg");
+        var reportPhotoMeta = document.getElementById("reportPhotoMeta");
+        var reportPhotoRemoveBtn = document.getElementById("reportPhotoRemoveBtn");
+
+        var reportVideoCameraInput = document.getElementById("reportVideoCameraInput");
+        var reportVideoFileInput = document.getElementById("reportVideoFileInput");
+        var reportVideoRecordBtn = document.getElementById("reportVideoRecordBtn");
+        var reportVideoFileBtn = document.getElementById("reportVideoFileBtn");
+        var reportVideoTimerDisplay = document.getElementById("reportVideoTimerDisplay");
+        var reportVideoRecorderBox = document.getElementById("reportVideoRecorderBox");
+        var reportVideoLiveEl = document.getElementById("reportVideoLiveEl");
+        var reportRecStartBtn = document.getElementById("reportRecStartBtn");
+        var reportRecStopBtn = document.getElementById("reportRecStopBtn");
+        var reportRecCancelBtn = document.getElementById("reportRecCancelBtn");
+        var reportVideoPreviewBox = document.getElementById("reportVideoPreviewBox");
+        var reportVideoPreviewEl = document.getElementById("reportVideoPreviewEl");
+        var reportVideoMeta = document.getElementById("reportVideoMeta");
+        var reportVideoRemoveBtn = document.getElementById("reportVideoRemoveBtn");
+
+        var reportProgressBox = document.getElementById("reportProgressBox");
+        var reportProgressText = document.getElementById("reportProgressText");
+        var reportProgressPct = document.getElementById("reportProgressPct");
+        var reportProgressFill = document.getElementById("reportProgressFill");
+        var reportErrorBox = document.getElementById("reportErrorBox");
+        var reportSubmitBtn = document.getElementById("reportSubmitBtn");
+        var reportSendIcon = document.getElementById("reportSendIcon");
+        var reportSpinnerIcon = document.getElementById("reportSpinnerIcon");
+        var reportSubmitBtnText = document.getElementById("reportSubmitBtnText");
+        var reportSuccessCard = document.getElementById("reportSuccessCard");
+        var reportSuccessLimitText = document.getElementById("reportSuccessLimitText");
+        var newReportBtn = document.getElementById("newReportBtn");
+
+        // Default report date = today (local)
+        function setDefaultReportDate() {
+          var now = new Date();
+          var yyyy = now.getFullYear();
+          var mm = String(now.getMonth() + 1).padStart(2, "0");
+          var dd = String(now.getDate()).padStart(2, "0");
+          reportDateInput.value = yyyy + "-" + mm + "-" + dd;
+        }
+        setDefaultReportDate();
+
+        var AZ_MONTHS = [
+          "Yanvar",
+          "Fevral",
+          "Mart",
+          "Aprel",
+          "May",
+          "İyun",
+          "İyul",
+          "Avqust",
+          "Sentyabr",
+          "Oktyabr",
+          "Noyabr",
+          "Dekabr",
+        ];
+        var AZ_WEEKDAYS = [
+          "Bazar",
+          "Bazar ertəsi",
+          "Çərşənbə axşamı",
+          "Çərşənbə",
+          "Cümə axşamı",
+          "Cümə",
+          "Şənbə",
+        ];
+
+        function formatAzDate(ts) {
+          var d = new Date(ts);
+          return (
+            d.getDate() +
+            " " +
+            AZ_MONTHS[d.getMonth()] +
+            " " +
+            d.getFullYear() +
+            " (" +
+            AZ_WEEKDAYS[d.getDay()] +
+            ")"
+          );
+        }
+
+        function readAllLimits() {
+          try {
+            var raw = localStorage.getItem(REPORT_LIMIT_STORAGE_KEY);
+            if (!raw) return {};
+            var parsed = JSON.parse(raw);
+            return parsed && typeof parsed === "object" ? parsed : {};
+          } catch (_err) {
+            return {};
+          }
+        }
+
+        function writeAllLimits(map) {
+          try {
+            localStorage.setItem(REPORT_LIMIT_STORAGE_KEY, JSON.stringify(map));
+          } catch (_err) {
+            // ignore storage errors
+          }
+        }
+
+        function normalizeCourierKey(rawId) {
+          return String(rawId || "")
+            .trim()
+            .toUpperCase();
+        }
+
+        function getCourierLimitStatus(rawId) {
+          var key = normalizeCourierKey(rawId);
+          if (!key) {
+            return {
+              key: "",
+              used: 0,
+              remaining: REPORT_MAX_PER_WEEK,
+              firstSentAt: null,
+              resetAt: null,
+            };
+          }
+
+          var map = readAllLimits();
+          var rec = map[key];
+          var now = Date.now();
+
+          if (!rec || typeof rec.firstSentAt !== "number" || typeof rec.count !== "number") {
+            return {
+              key: key,
+              used: 0,
+              remaining: REPORT_MAX_PER_WEEK,
+              firstSentAt: null,
+              resetAt: null,
+            };
+          }
+
+          var resetAt = rec.firstSentAt + SEVEN_DAYS_MS;
+          if (now >= resetAt) {
+            delete map[key];
+            writeAllLimits(map);
+            return {
+              key: key,
+              used: 0,
+              remaining: REPORT_MAX_PER_WEEK,
+              firstSentAt: null,
+              resetAt: null,
+            };
+          }
+
+          var used = Math.max(0, Math.min(REPORT_MAX_PER_WEEK, rec.count));
+          return {
+            key: key,
+            used: used,
+            remaining: REPORT_MAX_PER_WEEK - used,
+            firstSentAt: rec.firstSentAt,
+            resetAt: resetAt,
+          };
+        }
+
+        function consumeCourierLimit(rawId) {
+          var key = normalizeCourierKey(rawId);
+          if (!key) return REPORT_MAX_PER_WEEK;
+
+          var status = getCourierLimitStatus(key);
+          var map = readAllLimits();
+          var now = Date.now();
+          var firstSentAt = status.firstSentAt ? status.firstSentAt : now;
+          var newCount = Math.min(REPORT_MAX_PER_WEEK, status.used + 1);
+
+          map[key] = {
+            count: newCount,
+            firstSentAt: firstSentAt,
+          };
+          writeAllLimits(map);
+          return Math.max(0, REPORT_MAX_PER_WEEK - newCount);
+        }
+
+        var reportIsSubmitting = false;
+
+        function refreshReportLimitUI() {
+          var status = getCourierLimitStatus(reportCourierIdInput.value);
+          reportLimitText.textContent =
+            "Limitiniz: " + status.remaining + " / " + REPORT_MAX_PER_WEEK;
+
+          reportLimitBanner.classList.remove("is-warning", "is-exhausted");
+          if (status.remaining === 0) {
+            reportLimitBanner.classList.add("is-exhausted");
+            var resetDateStr = status.resetAt ? formatAzDate(status.resetAt) : "";
+            reportLimitBlockedText.textContent =
+              "Bu həftəlik 2 limitinizi istifadə etmisiniz. Növbəti limitiniz: " +
+              resetDateStr +
+              " tarixində açılacaq. Təcili lazımdırsa, aşağıdakı Təcili düyməsini basın.";
+            reportLimitBlockedBox.classList.remove("hidden");
+            reportSubmitBtn.disabled = true;
+          } else {
+            if (status.remaining === 1) {
+              reportLimitBanner.classList.add("is-warning");
+            }
+            reportLimitBlockedBox.classList.add("hidden");
+            reportSubmitBtn.disabled = reportIsSubmitting;
+          }
+          return status;
+        }
+
+        refreshReportLimitUI();
+
+        function showReportError(fieldKey, msg) {
+          var errEl = document.getElementById("err-" + fieldKey);
+          var inputEl = document.getElementById(fieldKey);
+          if (errEl) {
+            if (msg) {
+              errEl.textContent = msg;
+              errEl.classList.remove("hidden");
+            } else {
+              errEl.textContent = "";
+              errEl.classList.add("hidden");
+            }
+          }
+          if (inputEl && inputEl.classList.contains("field-input")) {
+            inputEl.classList.toggle("has-error", Boolean(msg));
+          }
+        }
+
+        [
+          [reportFullNameInput, "reportFullName"],
+          [reportCourierIdInput, "reportCourierId"],
+          [reportDateInput, "reportDate"],
+          [reportM10Input, "reportM10"],
+        ].forEach(function (pair) {
+          var el = pair[0];
+          var key = pair[1];
+          var evt = el.type === "date" ? "change" : "input";
+          el.addEventListener(evt, function () {
+            showReportError(key, "");
+            if (key === "reportCourierId") {
+              refreshReportLimitUI();
+            }
+          });
+        });
+
+        document.querySelectorAll('input[name="reportBank"]').forEach(function (radio) {
+          radio.addEventListener("change", function () {
+            showReportError("reportBank", "");
+          });
+        });
+
+        document.querySelectorAll('input[name="reportUrgency"]').forEach(function (radio) {
+          radio.addEventListener("change", function () {
+            showReportError("reportUrgency", "");
+          });
+        });
+
+        // Earnings Screenshot Upload (1 image required)
+        var reportPhotoFile = null;
+        var reportPhotoPreviewUrl = null;
+
+        function setReportPhotoFile(file) {
+          if (!file) return;
+          if (!file.type || file.type.indexOf("image/") !== 0) {
+            showReportError("reportPhoto", "Yalnız şəkil faylı seçilə bilər.");
+            return;
+          }
+          if (reportPhotoPreviewUrl) {
+            URL.revokeObjectURL(reportPhotoPreviewUrl);
+          }
+          reportPhotoFile = file;
+          reportPhotoPreviewUrl = URL.createObjectURL(file);
+          reportPhotoPreviewImg.src = reportPhotoPreviewUrl;
+          reportPhotoMeta.textContent =
+            (file.name || "ekran_sekli.jpg") + " (" + formatFileSize(file.size) + ")";
+          reportPhotoPreviewBox.classList.remove("hidden");
+          showReportError("reportPhoto", "");
+        }
+
+        function clearReportPhoto() {
+          if (reportPhotoPreviewUrl) {
+            URL.revokeObjectURL(reportPhotoPreviewUrl);
+            reportPhotoPreviewUrl = null;
+          }
+          reportPhotoFile = null;
+          reportPhotoPreviewImg.src = "";
+          reportPhotoPreviewBox.classList.add("hidden");
+        }
+
+        reportPhotoCameraBtn.addEventListener("click", function () {
+          if (!reportIsSubmitting) reportPhotoCameraInput.click();
+        });
+        reportPhotoFileBtn.addEventListener("click", function () {
+          if (!reportIsSubmitting) reportPhotoFileInput.click();
+        });
+        reportPhotoCameraInput.addEventListener("change", function () {
+          var f = reportPhotoCameraInput.files && reportPhotoCameraInput.files[0];
+          reportPhotoCameraInput.value = "";
+          if (f) setReportPhotoFile(f);
+        });
+        reportPhotoFileInput.addEventListener("change", function () {
+          var f = reportPhotoFileInput.files && reportPhotoFileInput.files[0];
+          reportPhotoFileInput.value = "";
+          if (f) setReportPhotoFile(f);
+        });
+        reportPhotoRemoveBtn.addEventListener("click", function () {
+          if (!reportIsSubmitting) clearReportPhoto();
+        });
+
+        // Short Video Capture & Upload (10 - 30s required)
+        var reportVideoFile = null;
+        var reportVideoPreviewUrl = null;
+        var reportVideoDuration = 0;
+
+        var activeMediaStream = null;
+        var activeMediaRecorder = null;
+        var recordedChunks = [];
+        var recIntervalId = null;
+        var recElapsedSec = 0;
+
+        function formatSecClock(sec) {
+          var s = Math.max(0, Math.round(sec));
+          var mins = String(Math.floor(s / 60)).padStart(2, "0");
+          var rem = String(s % 60).padStart(2, "0");
+          return mins + ":" + rem;
+        }
+
+        function setTimerDisplay(sec) {
+          reportVideoTimerDisplay.textContent = formatSecClock(sec) + " / 00:30";
+        }
+
+        function stopCameraStream() {
+          if (recIntervalId) {
+            window.clearInterval(recIntervalId);
+            recIntervalId = null;
+          }
+          if (activeMediaRecorder && activeMediaRecorder.state === "recording") {
+            try {
+              activeMediaRecorder.stop();
+            } catch (_err) {
+              // ignore
+            }
+          }
+          activeMediaRecorder = null;
+          if (activeMediaStream) {
+            activeMediaStream.getTracks().forEach(function (track) {
+              track.stop();
+            });
+            activeMediaStream = null;
+          }
+          reportVideoLiveEl.srcObject = null;
+          reportVideoRecorderBox.classList.add("hidden");
+          reportRecStartBtn.classList.remove("hidden");
+          reportRecStopBtn.classList.add("hidden");
+        }
+
+        function setReportVideoFile(file, knownDuration) {
+          if (!file) return;
+          if (!file.type || file.type.indexOf("video/") !== 0) {
+            showReportError("reportVideo", "Yalnız video faylı seçilə bilər.");
+            return;
+          }
+
+          var tempUrl = URL.createObjectURL(file);
+
+          var applyVerifiedVideo = function (durSec) {
+            if (durSec !== null && isFinite(durSec)) {
+              if (durSec < 9.5 || durSec > 30.9) {
+                URL.revokeObjectURL(tempUrl);
+                showReportError(
+                  "reportVideo",
+                  "Video müddəti 10 - 30 saniyə arası olmalıdır (seçilən: " +
+                    Math.round(durSec) +
+                    " san)."
+                );
+                setTimerDisplay(0);
+                return;
+              }
+              reportVideoDuration = Math.min(30, Math.max(10, Math.round(durSec)));
+            } else {
+              reportVideoDuration = 15;
+            }
+
+            if (reportVideoPreviewUrl) {
+              URL.revokeObjectURL(reportVideoPreviewUrl);
+            }
+            reportVideoFile = file;
+            reportVideoPreviewUrl = tempUrl;
+            reportVideoPreviewEl.src = tempUrl;
+            setTimerDisplay(reportVideoDuration);
+            reportVideoMeta.textContent =
+              (file.name || "hesabat_video.mp4") +
+              " · " +
+              formatSecClock(reportVideoDuration) +
+              " (" +
+              formatFileSize(file.size) +
+              ")";
+            reportVideoPreviewBox.classList.remove("hidden");
+            showReportError("reportVideo", "");
+          };
+
+          if (typeof knownDuration === "number" && knownDuration > 0) {
+            applyVerifiedVideo(knownDuration);
+            return;
+          }
+
+          var probeVideo = document.createElement("video");
+          probeVideo.preload = "metadata";
+          probeVideo.onloadedmetadata = function () {
+            var d = probeVideo.duration;
+            applyVerifiedVideo(isFinite(d) && d > 0 ? d : null);
+          };
+          probeVideo.onerror = function () {
+            URL.revokeObjectURL(tempUrl);
+            showReportError("reportVideo", "Video oxuna bilmədi, başqa video seçin.");
+          };
+          probeVideo.src = tempUrl;
+        }
+
+        function clearReportVideo() {
+          if (reportVideoPreviewUrl) {
+            URL.revokeObjectURL(reportVideoPreviewUrl);
+            reportVideoPreviewUrl = null;
+          }
+          reportVideoFile = null;
+          reportVideoDuration = 0;
+          reportVideoPreviewEl.removeAttribute("src");
+          reportVideoPreviewEl.load();
+          reportVideoPreviewBox.classList.add("hidden");
+          setTimerDisplay(0);
+        }
+
+        reportVideoRecordBtn.addEventListener("click", function () {
+          if (reportIsSubmitting) return;
+          showReportError("reportVideo", "");
+
+          if (
+            navigator.mediaDevices &&
+            navigator.mediaDevices.getUserMedia &&
+            typeof MediaRecorder !== "undefined"
+          ) {
+            clearReportVideo();
+            navigator.mediaDevices
+              .getUserMedia({
+                video: { facingMode: "environment" },
+                audio: true,
+              })
+              .then(function (stream) {
+                activeMediaStream = stream;
+                reportVideoLiveEl.srcObject = stream;
+                reportVideoRecorderBox.classList.remove("hidden");
+                reportRecStartBtn.classList.remove("hidden");
+                reportRecStopBtn.classList.add("hidden");
+                setTimerDisplay(0);
+              })
+              .catch(function () {
+                // Fallback to native mobile video camera input
+                reportVideoCameraInput.click();
+              });
+          } else {
+            reportVideoCameraInput.click();
+          }
+        });
+
+        reportRecStartBtn.addEventListener("click", function () {
+          if (!activeMediaStream) return;
+          recordedChunks = [];
+          recElapsedSec = 0;
+          setTimerDisplay(0);
+          showReportError("reportVideo", "");
+
+          var options = {};
+          if (typeof MediaRecorder.isTypeSupported === "function") {
+            if (MediaRecorder.isTypeSupported("video/mp4")) {
+              options.mimeType = "video/mp4";
+            } else if (MediaRecorder.isTypeSupported("video/webm;codecs=vp8,opus")) {
+              options.mimeType = "video/webm;codecs=vp8,opus";
+            } else if (MediaRecorder.isTypeSupported("video/webm")) {
+              options.mimeType = "video/webm";
+            }
+          }
+
+          try {
+            activeMediaRecorder = new MediaRecorder(activeMediaStream, options);
+          } catch (_err) {
+            activeMediaRecorder = new MediaRecorder(activeMediaStream);
+          }
+
+          activeMediaRecorder.ondataavailable = function (ev) {
+            if (ev.data && ev.data.size > 0) {
+              recordedChunks.push(ev.data);
+            }
+          };
+
+          activeMediaRecorder.onstop = function () {
+            var durationRecorded = recElapsedSec;
+            var mime = (activeMediaRecorder && activeMediaRecorder.mimeType) || "video/webm";
+            var ext = mime.indexOf("mp4") !== -1 ? "mp4" : "webm";
+            var blob = new Blob(recordedChunks, { type: mime });
+            stopCameraStream();
+
+            if (durationRecorded < 10) {
+              showReportError(
+                "reportVideo",
+                "Video ən azı 10 saniyə olmalıdır (çəkilən: " +
+                  durationRecorded +
+                  " san). Yenidən çəkin."
+              );
+              setTimerDisplay(0);
+              return;
+            }
+            var videoFileObj = new File([blob], "hesabat_video." + ext, { type: mime });
+            setReportVideoFile(videoFileObj, Math.min(30, durationRecorded));
+          };
+
+          activeMediaRecorder.start(250);
+          reportRecStartBtn.classList.add("hidden");
+          reportRecStopBtn.classList.remove("hidden");
+
+          recIntervalId = window.setInterval(function () {
+            recElapsedSec += 1;
+            setTimerDisplay(recElapsedSec);
+            if (recElapsedSec >= 30 && activeMediaRecorder && activeMediaRecorder.state === "recording") {
+              activeMediaRecorder.stop();
+            }
+          }, 1000);
+        });
+
+        reportRecStopBtn.addEventListener("click", function () {
+          if (activeMediaRecorder && activeMediaRecorder.state === "recording") {
+            activeMediaRecorder.stop();
+          }
+        });
+
+        reportRecCancelBtn.addEventListener("click", function () {
+          stopCameraStream();
+          setTimerDisplay(0);
+        });
+
+        reportVideoFileBtn.addEventListener("click", function () {
+          if (!reportIsSubmitting) {
+            stopCameraStream();
+            reportVideoFileInput.click();
+          }
+        });
+
+        reportVideoCameraInput.addEventListener("change", function () {
+          var f = reportVideoCameraInput.files && reportVideoCameraInput.files[0];
+          reportVideoCameraInput.value = "";
+          if (f) setReportVideoFile(f, null);
+        });
+
+        reportVideoFileInput.addEventListener("change", function () {
+          var f = reportVideoFileInput.files && reportVideoFileInput.files[0];
+          reportVideoFileInput.value = "";
+          if (f) setReportVideoFile(f, null);
+        });
+
+        reportVideoRemoveBtn.addEventListener("click", function () {
+          if (!reportIsSubmitting) clearReportVideo();
+        });
+
+        function updateReportProgress(pct, label) {
+          var clamped = Math.max(0, Math.min(100, Math.round(pct)));
+          reportProgressPct.textContent = clamped + "%";
+          reportProgressFill.style.width = clamped + "%";
+          if (label) reportProgressText.textContent = label;
+        }
+
+        function setReportSubmittingState(submitting) {
+          reportIsSubmitting = submitting;
+          if (submitting) {
+            reportSendIcon.classList.add("hidden");
+            reportSpinnerIcon.classList.remove("hidden");
+            reportSubmitBtnText.textContent = "Göndərilir...";
+            reportSubmitBtn.disabled = true;
+            reportProgressBox.classList.remove("hidden");
+          } else {
+            reportSendIcon.classList.remove("hidden");
+            reportSpinnerIcon.classList.add("hidden");
+            reportSubmitBtnText.textContent = "Hesabatı Göndər";
+            reportProgressBox.classList.add("hidden");
+            refreshReportLimitUI();
+          }
+
+          reportFullNameInput.disabled = submitting;
+          reportCourierIdInput.disabled = submitting;
+          reportDateInput.disabled = submitting;
+          reportM10Input.disabled = submitting;
+          reportCardNumberInput.disabled = submitting;
+          reportPhotoCameraBtn.disabled = submitting;
+          reportPhotoFileBtn.disabled = submitting;
+          reportPhotoRemoveBtn.disabled = submitting;
+          reportVideoRecordBtn.disabled = submitting;
+          reportVideoFileBtn.disabled = submitting;
+          reportVideoRemoveBtn.disabled = submitting;
+          document
+            .querySelectorAll('input[name="reportBank"], input[name="reportUrgency"]')
+            .forEach(function (r) {
+              r.disabled = submitting;
+            });
+        }
+
+        function getCheckedRadioValue(name) {
+          var checked = document.querySelector('input[name="' + name + '"]:checked');
+          return checked ? checked.value : "";
+        }
+
+        function validateHesabatForm() {
+          var valid = true;
+          var firstInvalidEl = null;
+
+          var trackError = function (key, msg, focusEl) {
+            showReportError(key, msg);
+            if (msg) {
+              valid = false;
+              if (!firstInvalidEl && focusEl) firstInvalidEl = focusEl;
+            }
+          };
+
+          trackError(
+            "reportFullName",
+            reportFullNameInput.value.trim() ? "" : "Bu xana məcburidir",
+            reportFullNameInput
+          );
+          trackError(
+            "reportCourierId",
+            reportCourierIdInput.value.trim() ? "" : "Bu xana məcburidir",
+            reportCourierIdInput
+          );
+          trackError(
+            "reportDate",
+            reportDateInput.value ? "" : "Tarix seçin",
+            reportDateInput
+          );
+          trackError(
+            "reportM10",
+            reportM10Input.value.trim() ? "" : "Bu xana məcburidir",
+            reportM10Input
+          );
+          trackError(
+            "reportBank",
+            getCheckedRadioValue("reportBank") ? "" : "Bank seçimi məcburidir",
+            document.querySelector('input[name="reportBank"]')
+          );
+          trackError(
+            "reportPhoto",
+            reportPhotoFile ? "" : "Qazanc ekranının şəkli məcburidir",
+            reportPhotoFileBtn
+          );
+          trackError(
+            "reportVideo",
+            reportVideoFile ? "" : "10 - 30 saniyəlik video məcburidir",
+            reportVideoFileBtn
+          );
+          trackError(
+            "reportUrgency",
+            getCheckedRadioValue("reportUrgency") ? "" : "Hesabat növünü seçin",
+            document.querySelector('input[name="reportUrgency"]')
+          );
+
+          if (!valid && firstInvalidEl) {
+            firstInvalidEl.scrollIntoView({ behavior: "smooth", block: "center" });
+          }
+          return valid;
+        }
+
+        function sendTelegramHesabatText(remainingAfter) {
+          var bankVal = getCheckedRadioValue("reportBank");
+          var urgencyVal = getCheckedRadioValue("reportUrgency");
+          var cardVal = reportCardNumberInput.value.trim() || "Yazılmayıb";
+          var urgencyShort = urgencyVal === "Təcili Lazımdır" ? "Təcili" : "Adi";
+
+          var text = [
+            "💰 YENİ QAZANC TƏLƏBİ - İşin Bitibsə Qazancını İndi Al",
+            "Ad: " + reportFullNameInput.value.trim(),
+            "Kuryer ID: " + reportCourierIdInput.value.trim(),
+            "Tarix: " + reportDateInput.value,
+            "M10: " + reportM10Input.value.trim(),
+            "Bank: " + bankVal,
+            "Kart: " + cardVal,
+            "Növ: " + urgencyShort,
+            "Limit: " + remainingAfter + "/2 qaldı",
+          ].join("\n");
+
+          return fetch(
+            "https://api.telegram.org/bot" + EARNINGS_BOT_TOKEN + "/sendMessage",
+            {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                chat_id: EARNINGS_CHAT_ID,
+                text: text,
+              }),
+            }
+          )
+            .then(function (resp) {
+              if (!resp.ok) return false;
+              return resp.json().then(function (d) {
+                return Boolean(d && d.ok);
+              });
+            })
+            .catch(function () {
+              return false;
+            });
+        }
+
+        function uploadReportMediaXhr(endpoint, fieldName, file, caption, startPct, endPct) {
+          return new Promise(function (resolve) {
+            var formData = new FormData();
+            formData.append("chat_id", EARNINGS_CHAT_ID);
+            formData.append("caption", caption.slice(0, 1024));
+            formData.append(fieldName, file, file.name || "media");
+
+            var xhr = new XMLHttpRequest();
+            xhr.open(
+              "POST",
+              "https://api.telegram.org/bot" + EARNINGS_BOT_TOKEN + "/" + endpoint,
+              true
+            );
+
+            xhr.upload.onprogress = function (ev) {
+              if (ev.lengthComputable) {
+                var ratio = ev.loaded / ev.total;
+                updateReportProgress(
+                  startPct + ratio * (endPct - startPct),
+                  "Göndərilir..."
+                );
+              }
+            };
+
+            xhr.onload = function () {
+              if (xhr.status >= 200 && xhr.status < 300) {
+                try {
+                  var parsed = JSON.parse(xhr.responseText);
+                  resolve(Boolean(parsed && parsed.ok));
+                } catch (_err) {
+                  resolve(false);
+                }
+              } else {
+                resolve(false);
+              }
+            };
+
+            xhr.onerror = function () {
+              resolve(false);
+            };
+
+            xhr.send(formData);
+          });
+        }
+
+        hesabatForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          if (reportIsSubmitting) return;
+
+          var limitStatus = refreshReportLimitUI();
+          if (limitStatus.remaining <= 0) {
+            reportLimitBlockedBox.scrollIntoView({ behavior: "smooth", block: "center" });
+            return;
+          }
+
+          if (!validateHesabatForm()) return;
+
+          // Re-check limit with entered ID right before sending
+          limitStatus = refreshReportLimitUI();
+          if (limitStatus.remaining <= 0) {
+            reportLimitBlockedBox.scrollIntoView({ behavior: "smooth", block: "center" });
+            return;
+          }
+
+          reportErrorBox.classList.add("hidden");
+          stopCameraStream();
+          setReportSubmittingState(true);
+          updateReportProgress(8, "Göndərilir...");
+
+          var fullName = reportFullNameInput.value.trim();
+          var courierId = reportCourierIdInput.value.trim();
+          var dateVal = reportDateInput.value;
+          var remainingAfter = Math.max(0, limitStatus.remaining - 1);
+
+          sendTelegramHesabatText(remainingAfter)
+            .then(function (msgOk) {
+              if (!msgOk) return false;
+              updateReportProgress(25, "Şəkil göndərilir...");
+              var photoCaption = "💰 Qazanc - " + fullName + " - " + courierId + " - " + dateVal;
+              return uploadReportMediaXhr(
+                "sendPhoto",
+                "photo",
+                reportPhotoFile,
+                photoCaption,
+                25,
+                55
+              ).then(function (pOk) {
+                if (pOk) return true;
+                return uploadReportMediaXhr(
+                  "sendDocument",
+                  "document",
+                  reportPhotoFile,
+                  photoCaption,
+                  25,
+                  55
+                );
+              });
+            })
+            .then(function (photoOk) {
+              if (!photoOk) return false;
+              updateReportProgress(60, "Video göndərilir...");
+              var videoCaption = "💰 Qazanc Videosu - " + fullName + " - " + courierId;
+              return uploadReportMediaXhr(
+                "sendVideo",
+                "video",
+                reportVideoFile,
+                videoCaption,
+                60,
+                98
+              ).then(function (vOk) {
+                if (vOk) return true;
+                return uploadReportMediaXhr(
+                  "sendDocument",
+                  "document",
+                  reportVideoFile,
+                  videoCaption,
+                  60,
+                  98
+                );
+              });
+            })
+            .then(function (allOk) {
+              if (!allOk) {
+                setReportSubmittingState(false);
+                reportErrorBox.classList.remove("hidden");
+                reportErrorBox.scrollIntoView({ behavior: "smooth", block: "center" });
+                return;
+              }
+
+              updateReportProgress(100, "Tamamlandı!");
+              var leftCount = consumeCourierLimit(courierId);
+              setReportSubmittingState(false);
+
+              reportSuccessLimitText.textContent =
+                "Limitiniz: " + leftCount + " / " + REPORT_MAX_PER_WEEK + " qaldı.";
+              hesabatForm.classList.add("hidden");
+              reportLimitBlockedBox.classList.add("hidden");
+              reportSuccessCard.classList.remove("hidden");
+              reportSuccessCard.scrollIntoView({ behavior: "smooth", block: "center" });
+            });
+        });
+
+        newReportBtn.addEventListener("click", function () {
+          hesabatForm.reset();
+          setDefaultReportDate();
+          clearReportPhoto();
+          clearReportVideo();
+          reportErrorBox.classList.add("hidden");
+          [
+            "reportFullName",
+            "reportCourierId",
+            "reportDate",
+            "reportM10",
+            "reportBank",
+            "reportPhoto",
+            "reportVideo",
+            "reportUrgency",
+          ].forEach(function (k) {
+            showReportError(k, "");
+          });
+          reportSuccessCard.classList.add("hidden");
+          hesabatForm.classList.remove("hidden");
+          refreshReportLimitUI();
+          hesabatSection.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
 
         // FAQ Accordion
         var faqTriggers = document.querySelectorAll(".faq-trigger");
@@ -3736,10 +6135,68 @@
         });
 
         window.addEventListener("keydown", function (e) {
-          if (e.key === "Escape" && !invitePopupBackdrop.classList.contains("hidden")) {
-            closeInvitePopup();
+          if (e.key === "Escape") {
+            if (!sampleVideoModal.classList.contains("hidden")) {
+              closeSampleVideoModal();
+            } else if (!invitePopupBackdrop.classList.contains("hidden")) {
+              closeInvitePopup();
+            }
           }
         });
+
+        // Centered Sample Video Modal
+        var openSampleVideoBtn = document.getElementById("openSampleVideoBtn");
+        var sampleVideoModal = document.getElementById("sampleVideoModal");
+        var closeSampleVideoTopBtn = document.getElementById("closeSampleVideoTopBtn");
+        var closeSampleVideoBottomBtn = document.getElementById("closeSampleVideoBottomBtn");
+        var sampleVideoPlayer = document.getElementById("sampleVideoPlayer");
+        var sampleVideoFallback = document.getElementById("sampleVideoFallback");
+
+        if (sampleVideoPlayer) {
+          sampleVideoPlayer.addEventListener("error", function () {
+            sampleVideoPlayer.classList.add("hidden");
+            if (sampleVideoFallback) sampleVideoFallback.classList.remove("hidden");
+          });
+        }
+
+        function openSampleVideoModal() {
+          sampleVideoModal.classList.remove("hidden");
+          if (sampleVideoPlayer && !sampleVideoPlayer.classList.contains("hidden")) {
+            sampleVideoPlayer.currentTime = 0;
+          }
+        }
+
+        function closeSampleVideoModal() {
+          if (sampleVideoPlayer) {
+            try {
+              sampleVideoPlayer.pause();
+            } catch (_err) {
+              // ignore
+            }
+          }
+          sampleVideoModal.classList.add("hidden");
+          hesabatSection.classList.remove("hidden");
+          if (reportSuccessCard.classList.contains("hidden")) {
+            hesabatForm.classList.remove("hidden");
+          }
+        }
+
+        if (openSampleVideoBtn) {
+          openSampleVideoBtn.addEventListener("click", openSampleVideoModal);
+        }
+        if (closeSampleVideoTopBtn) {
+          closeSampleVideoTopBtn.addEventListener("click", closeSampleVideoModal);
+        }
+        if (closeSampleVideoBottomBtn) {
+          closeSampleVideoBottomBtn.addEventListener("click", closeSampleVideoModal);
+        }
+        if (sampleVideoModal) {
+          sampleVideoModal.addEventListener("click", function (e) {
+            if (e.target === sampleVideoModal) {
+              closeSampleVideoModal();
+            }
+          });
+        }
 
         var copyResetTimer = null;
         function copyRegistrationLink() {
